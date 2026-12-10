@@ -168,7 +168,7 @@ The tests check the place name matcher in `scripts/location_analytics.py`, inclu
 
 ## Data notes
 
-The `data/` folder and several files in `outputs/` hold the full comment text. The source and terms of use of these comments are not written down in this repository. A few comments contain phone numbers or names. Treat the raw files with care before reusing them, and prefer the derived outputs (counts, topics, charts).
+The `data/` folder and several files in `outputs/` hold the full comment text. The source and terms of use of these comments are not written down in this repository. Phone numbers and names of private people found in the comments have been replaced with `[phone removed]` and `[name removed]`. Treat the raw files with care before reusing them, and prefer the derived outputs (counts, topics, charts).
 
 The boundary and district files in `data/in_use/bangladesh_map_json_files/` came from outside this project and their source and licence are not recorded here.
 
@@ -180,4 +180,8 @@ The boundary and district files in `data/in_use/bangladesh_map_json_files/` came
 
 ## Licence
 
-No licence has been chosen yet, so the code is all rights reserved for now.
+The code (scripts, notebooks, tests and the project page) is under the MIT License; see `LICENSE`.
+
+The MIT License covers the code only. It does not cover the comment data in `data/` or the comment text inside `outputs/`: those comments were written by other people, and the terms of their source are not confirmed. A few phone numbers and names of private people have been replaced with `[phone removed]` and `[name removed]`.
+
+The fonts keep their own licences: Noto Sans Bengali and Hind Siliguri are under the SIL Open Font License 1.1.
