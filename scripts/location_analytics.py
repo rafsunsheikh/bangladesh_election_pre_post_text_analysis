@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import argparse
 import re
+import unicodedata
 from itertools import combinations
 from pathlib import Path
 
@@ -49,12 +50,15 @@ LOCATION_ALIASES = {
     "cox's bazar": "Cox's Bazar",
     "কক্সবাজার": "Cox's Bazar",
 }
+# Bangla letters such as ড় and য় can be typed as one code point or as a base
+# letter plus a nukta. Compare both sides in NFC so the two spellings match.
+LOCATION_ALIASES = {unicodedata.normalize("NFC", k): v for k, v in LOCATION_ALIASES.items()}
 
 SPACE_RE = re.compile(r"\s+")
 def normalize_location(value: str) -> str | None:
     if value is None or (isinstance(value, float) and pd.isna(value)):
         return None
-    raw = str(value).strip()
+    raw = unicodedata.normalize("NFC", str(value)).strip()
     if not raw or raw.lower() == "nan":
         return None
     key = SPACE_RE.sub(" ", raw.lower()).replace("’", "'").strip()
