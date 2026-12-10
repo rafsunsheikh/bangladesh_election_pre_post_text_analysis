@@ -7,15 +7,15 @@ after_election,Khulna,160,157,0.03281772575250836
 after_election,Cumilla,142,119,0.024874581939799332
 after_election,Gazipur,121,116,0.024247491638795988
 after_election,Rangpur,109,106,0.022157190635451504
+after_election,Mymensingh,86,81,0.0169314381270903
 after_election,Rajshahi,83,79,0.016513377926421404
-after_election,Mymensingh,76,76,0.01588628762541806
+after_election,Noakhali,67,61,0.012750836120401338
+after_election,Bogura,65,48,0.010033444816053512
 after_election,Chandpur,60,60,0.01254180602006689
-after_election,Noakhali,60,60,0.01254180602006689
-after_election,Bogura,54,44,0.00919732441471572
 after_election,Tangail,52,52,0.010869565217391304
 after_election,Pabna,46,46,0.009615384615384616
+after_election,Narayanganj,45,45,0.009406354515050168
 after_election,Bhola,44,44,0.00919732441471572
-after_election,Narayanganj,44,44,0.00919732441471572
 after_election,Cox's Bazar,43,40,0.008361204013377926
 after_election,Feni,43,40,0.008361204013377926
 after_election,Jessore,43,43,0.00898829431438127
@@ -47,10 +47,8 @@ after_election,Gopalganj,12,12,0.002508361204013378
 after_election,Magura,12,12,0.002508361204013378
 after_election,Kurigram,11,11,0.00229933110367893
 after_election,Natore,11,11,0.00229933110367893
-after_election,বগুড়া,11,11,0.00229933110367893
 after_election,Netrokona,10,10,0.0020903010033444815
 after_election,কিশোরগঞ্জ,10,10,0.0020903010033444815
-after_election,ময়মনসিংহ,10,10,0.0020903010033444815
 after_election,Nilphamari,9,9,0.0018812709030100335
 after_election,Rajbari,9,9,0.0018812709030100335
 after_election,Narail,8,8,0.0016722408026755853
@@ -62,7 +60,6 @@ after_election,Gaibandha,7,7,0.001463210702341137
 after_election,Jashore,7,7,0.001463210702341137
 after_election,চাঁদপুর,7,7,0.001463210702341137
 after_election,নওগাঁ,7,7,0.001463210702341137
-after_election,নোয়াখালী,7,7,0.001463210702341137
 after_election,পাবনা,7,7,0.001463210702341137
 after_election,ভোলা,7,7,0.001463210702341137
 after_election,Bandarban,6,6,0.001254180602006689
@@ -107,7 +104,6 @@ after_election,Jhenaidah,1,1,0.00020903010033444816
 after_election,MunশIganj,1,1,0.00020903010033444816
 after_election,খাও হালুয়া,1,1,0.00020903010033444816
 after_election,টাঙ্গাইল,1,1,0.00020903010033444816
-after_election,নারায়ণগঞ্জ,1,1,0.00020903010033444816
 after_election,পটুয়াখালী,1,1,0.00020903010033444816
 after_election,মাগুরা,1,1,0.00020903010033444816
 after_election,মুন্সিগঞ্জ,1,1,0.00020903010033444816
@@ -119,11 +115,11 @@ after_forming_government,Barishal,120,109,0.026246087165904167
 after_forming_government,Cumilla,79,66,0.01589212617385023
 after_forming_government,Sylhet,77,66,0.01589212617385023
 after_forming_government,Gazipur,72,71,0.01709607512641464
+after_forming_government,Mymensingh,60,60,0.014447387430772935
+after_forming_government,Noakhali,57,53,0.01276185889718276
 after_forming_government,Rangpur,57,56,0.013484228268721405
-after_forming_government,Mymensingh,55,55,0.013243438478208525
 after_forming_government,Rajshahi,52,47,0.011317120154105466
-after_forming_government,Noakhali,51,51,0.012280279316156995
-after_forming_government,Bogura,36,32,0.007705273296412232
+after_forming_government,Bogura,44,34,0.008186852877437997
 after_forming_government,Cox's Bazar,36,32,0.007705273296412232
 after_forming_government,Pabna,34,34,0.008186852877437997
 after_forming_government,Tangail,29,29,0.006982903924873585
@@ -132,8 +128,8 @@ after_forming_government,Kishoreganj,28,28,0.006742114134360703
 after_forming_government,Sirajganj,28,28,0.006742114134360703
 after_forming_government,Feni,25,24,0.005778954972309174
 after_forming_government,Kushtia,25,25,0.006019744762822056
+after_forming_government,Narayanganj,25,24,0.005778954972309174
 after_forming_government,Jessore,24,24,0.005778954972309174
-after_forming_government,Narayanganj,24,24,0.005778954972309174
 after_forming_government,Dinajpur,23,23,0.005538165181796292
 after_forming_government,Bhola,22,22,0.005297375391283409
 after_forming_government,Lakshmipur,22,22,0.005297375391283409
@@ -156,7 +152,6 @@ after_forming_government,Sunamganj,9,9,0.0021671081146159405
 after_forming_government,Thakurgaon,9,9,0.0021671081146159405
 after_forming_government,Narail,8,7,0.0016855285335901757
 after_forming_government,পাবনা,8,8,0.001926318324103058
-after_forming_government,বগুড়া,8,8,0.001926318324103058
 after_forming_government,Habiganj,7,7,0.0016855285335901757
 after_forming_government,Panchagarh,7,7,0.0016855285335901757
 after_forming_government,যশোর,7,7,0.0016855285335901757
@@ -165,7 +160,6 @@ after_forming_government,Jhenaidah,6,6,0.0014447387430772936
 after_forming_government,Naogaon,6,6,0.0014447387430772936
 after_forming_government,Rangamati,6,6,0.0014447387430772936
 after_forming_government,চাঁদপুর,6,6,0.0014447387430772936
-after_forming_government,নোয়াখালী,6,6,0.0014447387430772936
 after_forming_government,Barguna,5,5,0.0012039489525644113
 after_forming_government,Joypurhat,5,5,0.0012039489525644113
 after_forming_government,Pirojpur,5,5,0.0012039489525644113
@@ -173,7 +167,6 @@ after_forming_government,কুষ্টিয়া,5,5,0.0012039489525644113
 after_forming_government,নাটোর,5,5,0.0012039489525644113
 after_forming_government,ফরিদপুর,5,5,0.0012039489525644113
 after_forming_government,ভোলা,5,5,0.0012039489525644113
-after_forming_government,ময়মনসিংহ,5,5,0.0012039489525644113
 after_forming_government,Jashore,4,4,0.000963159162051529
 after_forming_government,Madaripur,4,4,0.000963159162051529
 after_forming_government,Nilphamari,4,4,0.000963159162051529
@@ -207,7 +200,6 @@ after_forming_government,গোপালগঞ্জ,1,1,0.00024078979051288225
 after_forming_government,চুয়াডাঙ্গা,1,1,0.00024078979051288225
 after_forming_government,ঝালকাঠি,1,1,0.00024078979051288225
 after_forming_government,টাঙ্গাইল,1,1,0.00024078979051288225
-after_forming_government,নারায়ণগঞ্জ,1,1,0.00024078979051288225
 after_forming_government,নীলফামারী,1,1,0.00024078979051288225
 after_forming_government,পটুয়াখালী,1,1,0.00024078979051288225
 after_forming_government,বাগেরহাট,1,1,0.00024078979051288225

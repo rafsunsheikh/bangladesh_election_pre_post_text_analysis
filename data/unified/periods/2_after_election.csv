@@ -1,6 +1,6 @@
 Comment,Location 1,Location 2,Location 3,Sentiment,sentiment_confidence,sentiment_source,needs_review
 জিলাপি আছে নাকি?,,,,Negative,0.3840043469924593,auto_second_pass_kept,True
-"Anayet Ahamed: জি ভাই, পুরো ইফতারের সামগ্রী ছিল!!",,,,Sarcastic_negative,0.3658751541779687,auto_second_pass_kept,True
+"[name removed]: জি ভাই, পুরো ইফতারের সামগ্রী ছিল!!",,,,Sarcastic_negative,0.3658751541779687,auto_second_pass_kept,True
 দাঁড়িপাল্লার জয় হবে ইনশাআল্লাহ।,,,,Positive,0.6719670649890155,model_autofill,False
 "হ, ঈদের দিন আজ।",,,,Sarcastic_negative,0.3301117669670215,auto_second_pass_kept,True
 সবার আগে বাংলাদেশ।,,,,Positive,0.8256836474469921,model_autofill,False
@@ -3315,7 +3315,7 @@ Go to India and meet with sekh hasina,Dhaka,,,Neutral,0.4663269379980966,model,T
 দাউদকান্দি হতে প্রেসিডেন্ট হবে বলে রাখলাম,Dhaka,,,Neutral,0.6824402806697006,model,False
 """BNP, do the needful asap""",Dhaka,Chittagong,Lakshmipur,Sarcastic_negative,0.4621607850553525,model,True
 খেলা যে চলছে কোন লেভেলে,Bogura,Bogra,,Sarcastic_negative,0.5495739102958527,model,False
-পৃথিবীর এমন কেউ কি নাই একটা জীবন বাচাতে কিছু টাকা দিয়ে পাশে দারানোর মতো ।বিকাশ ০১৭৪৭০১০৪৩৭। plz plz,Dhaka,,,Sarcastic_negative,0.525120106105792,model,False
+পৃথিবীর এমন কেউ কি নাই একটা জীবন বাচাতে কিছু টাকা দিয়ে পাশে দারানোর মতো ।বিকাশ [phone removed]। plz plz,Dhaka,,,Sarcastic_negative,0.525120106105792,model,False
 আমার মনে হয় সবচেয়ে অকেজো রাষ্টপতি তিনি,Chittagong,Brahmanbaria,,Negative,0.4835848956240257,model,True
 Faaaaaahhhhh,Dhaka,,,Sarcastic_negative,0.4308803822535048,model,True
 আলহামদুলিল্লাহ,Chittagong,,,Positive,0.6961564278676875,model,False

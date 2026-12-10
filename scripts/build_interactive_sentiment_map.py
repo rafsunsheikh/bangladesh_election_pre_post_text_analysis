@@ -49,6 +49,12 @@ def parse_args():
         default="outputs/notebook_assets/bangladesh_interactive_sentiment_map.html",
     )
     ap.add_argument(
+        "--tiles",
+        default="OpenStreetMap",
+        help="Folium basemap. CartoDB tiles now need an API key and draw "
+        "'API key required' over the map without one.",
+    )
+    ap.add_argument(
         "--division-geojson",
         default="data/in_use/bangladesh_map_json_files/bangladesh_divisions_simplified.geojson",
     )
@@ -172,7 +178,7 @@ def main() -> None:
         zoom_start=7,
         zoom_snap=0.2,
         zoom_delta=0.2,
-        tiles="cartodbpositron",
+        tiles=args.tiles,
     )
 
     div_geo_path = Path(args.division_geojson)

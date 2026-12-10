@@ -1,6 +1,12 @@
 # Bangladesh Election Text Analysis
 
-This repository generates election text analytics and location-based visualizations for Bangladesh election-period social text.
+Python scripts and notebooks that study 26,421 Bangla social media comments written around the 2026 Bangladesh election, in five periods from before the vote to after June 2026. They label the mood of each comment (negative, sarcastic negative, neutral or positive), find topics and top words, count the districts people named, and build maps and a one-file dashboard.
+
+- Project page: https://rafsunsheikh.github.io/bangladesh_election_pre_post_text_analysis/
+- Live dashboard: https://rafsunsheikh.github.io/bangladesh_2026_election_visual_analysis.html
+- Location map (older build): https://rafsunsheikh.github.io/bangladesh_interactive_location_map.html
+
+The project page shows derived results only (counts, shares, top words and topics). Its data comes from `scripts/build_project_page_data.py`.
 
 ## Unified Dataset
 
@@ -12,9 +18,9 @@ All collected data is merged into one chronological corpus of **26,421 comments 
 ```
 
 Outputs:
-- `data/unified/unified_comments.csv` — one row per retained comment, with `period`, `period_order`, `source_file`
-- `data/unified/periods/<order>_<period>.csv` — per-period slices consumed by the analytics scripts
-- `data/unified/coverage_report.md` — rows, location coverage, and sentiment mix per period
+- `data/unified/unified_comments.csv`: one row per retained comment, with `period`, `period_order`, `source_file`
+- `data/unified/periods/<order>_<period>.csv`: per-period slices consumed by the analytics scripts
+- `data/unified/coverage_report.md`: rows, location coverage, and sentiment mix per period
 
 | order | period | comments | location coverage |
 | --- | --- | --- | --- |
@@ -26,10 +32,10 @@ Outputs:
 
 Periods 1 and 4 carry no location annotations, so the maps and location analytics use periods 2, 3, and 5 only. A period at 0% coverage is **absent** from the maps, not zero-mention.
 
-Edit the `SOURCES` registry at the top of `scripts/build_unified_dataset.py` to re-scope which files belong to which period — nothing else hardcodes the period layout.
+Edit the `SOURCES` registry at the top of `scripts/build_unified_dataset.py` to re-scope which files belong to which period; nothing else hardcodes the period layout.
 
 ### Duplicate handling
-Some source files overlap: the cumulative `post_election_..._09_march` export re-includes 665 comments that also form the tightly-windowed `after_forming_government` file, and 943 June comments reappear in the post-June sheet. The builder resolves these with `--duplicate-policy latest` (default), assigning a repeated comment to its most recent period, which is also the one carrying the location annotations. Comments under 25 characters are exempt — short phrases like `ঠিক` or `আলহামদুলিল্লাহ` recur legitimately from different commenters, each with its own location.
+Some source files overlap: the cumulative `post_election_..._09_march` export re-includes 665 comments that also form the tightly-windowed `after_forming_government` file, and 943 June comments reappear in the post-June sheet. The builder resolves these with `--duplicate-policy latest` (default), assigning a repeated comment to its most recent period, which is also the one carrying the location annotations. Comments under 25 characters are exempt, because short phrases like `ঠিক` or `আলহামদুলিল্লাহ` recur legitimately from different commenters, each with its own location.
 
 ## Source Datasets
 - `data/in_use/Before Election some annotated.final.csv`
@@ -41,7 +47,7 @@ Some source files overlap: the cumulative `post_election_..._09_march` export re
 - `data/june_data/June data number 2.csv`
 - `data/in_use/post_june_2026_with_location.annotated.completed.csv`
 
-`data/june_data/June_Data_Bangla_Only-1.csv` is intentionally excluded — every unique comment in it already appears in `June Data for sir-1`.
+`data/june_data/June_Data_Bangla_Only-1.csv` is intentionally excluded, because every unique comment in it already appears in `June Data for sir-1`.
 
 `post_june_2026_with_location...csv` is generated from `data/data_location_cleaned_sheet_2.xlsx` by `scripts/prepare_post_june_dataset.py`, which repairs a known upstream text corruption (`উদ্` → `উদ্দিন`, 31 rows) and fills sentiment columns from the second-pass model.
 
@@ -112,7 +118,7 @@ Build tabbed dashboard:
 .venv/bin/python scripts/build_standalone_dashboard.py
 ```
 
-Produces `outputs/dashboard/standalone_dashboard.html` — **one ~5.8 MB file** with every chart, image, and map inlined (SVGs as markup, PNGs as data URIs, maps as `iframe srcdoc`). No sibling assets, no Bootstrap CDN. Copy it anywhere and it works; open it directly from disk with no local server.
+Produces `outputs/dashboard/standalone_dashboard.html`: **one ~5.8 MB file** with every chart, image, and map inlined (SVGs as markup, PNGs as data URIs, maps as `iframe srcdoc`). No sibling assets, no Bootstrap CDN. Copy it anywhere and it works; open it directly from disk with no local server.
 
 The embedded maps still fetch Leaflet and their basemap tiles from the network at view time, so the two map tabs need an internet connection to draw. Everything else is fully local.
 
@@ -139,3 +145,43 @@ The embedded maps still fetch Leaflet and their basemap tiles from the network a
 ## Notes
 - Dashboard values are visually scaled by `x5` for readability.
 - Source CSV outputs in `outputs/election_text_analysis/` and `outputs/location_analytics/` remain unscaled analytical outputs unless explicitly transformed in script logic.
+
+## Tests
+
+```bash
+python -m unittest discover -s tests
+```
+
+The tests check the place name matcher in `scripts/location_analytics.py`, including Bangla names typed in either Unicode form (for example বগুড়া written with one code point for ড় or with a base letter plus a nukta).
+
+## Map tiles
+
+`build_interactive_location_map.py` and `build_interactive_sentiment_map.py` take `--tiles` (default `OpenStreetMap`). CartoDB tiles now need an API key and draw "API key required" over the map without one, so they are no longer the default.
+
+## Limits
+
+- Only 413 of the 26,421 sentiment labels were set by hand, all in the `before_election` period. The rest come from the models in `models/`, so the sentiment shares describe the model's view, not a checked count.
+- The benchmark in `notebooks/elite_text_analytics_lab.ipynb` trains and tests on labels that are mostly model-made, so its score is not a real accuracy figure.
+- `before_election` and `june_2026` have no place tags. Place names can mean a city, district or division and are counted as one district.
+- `location_analytics.py` and `build_interactive_location_map.py` each have their own name matcher, so their totals differ a little (Dhaka: 4,796 against 4,683).
+- Some spellings are still counted apart, for example `Jessore` and `Jashore`, and some Bangla district names are not in `LOCATION_ALIASES`.
+
+## Data notes
+
+The `data/` folder and several files in `outputs/` hold the full comment text. The source and terms of use of these comments are not written down in this repository. Phone numbers and names of private people found in the comments have been replaced with `[phone removed]` and `[name removed]`. Treat the raw files with care before reusing them, and prefer the derived outputs (counts, topics, charts).
+
+The boundary and district files in `data/in_use/bangladesh_map_json_files/` came from outside this project and their source and licence are not recorded here.
+
+## Credits
+
+- Analysis: pandas, NumPy, scikit-learn, matplotlib, wordcloud, joblib.
+- Maps: folium and Leaflet, with tiles © OpenStreetMap contributors.
+- Fonts: Noto Sans Bengali (Google, SIL Open Font License 1.1) for the charts; Hind Siliguri (Indian Type Foundry, SIL Open Font License 1.1) for the project page, in `docs/fonts/`.
+
+## Licence
+
+The code (scripts, notebooks, tests and the project page) is under the MIT License; see `LICENSE`.
+
+The MIT License covers the code only. It does not cover the comment data in `data/` or the comment text inside `outputs/`: those comments were written by other people, and the terms of their source are not confirmed. A few phone numbers and names of private people have been replaced with `[phone removed]` and `[name removed]`.
+
+The fonts keep their own licences: Noto Sans Bengali and Hind Siliguri are under the SIL Open Font License 1.1.

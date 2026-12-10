@@ -97,6 +97,12 @@ def parse_args():
         ],
     )
     ap.add_argument("--output-html", default="outputs/notebook_assets/bangladesh_interactive_location_map.html")
+    ap.add_argument(
+        "--tiles",
+        default="OpenStreetMap",
+        help="Folium basemap. CartoDB tiles now need an API key and draw "
+        "'API key required' over the map without one.",
+    )
     ap.add_argument("--mention-multiplier", type=float, default=1.0)
     ap.add_argument(
         "--division-geojson",
@@ -200,7 +206,7 @@ def main():
         zoom_start=7,
         zoom_snap=0.2,
         zoom_delta=0.2,
-        tiles="cartodbpositron",
+        tiles=args.tiles,
     )
 
     div_geo_path = Path(args.division_geojson)

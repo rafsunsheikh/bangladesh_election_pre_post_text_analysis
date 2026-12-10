@@ -1356,7 +1356,7 @@ Indian agent,,,,Negative,0.3113418963308571,manual,True,before_election,1,Before
 আরে চান্দাবাজ মির্জা আব্বাস,,,,Negative,0.468734881219276,manual,True,before_election,1,Before Election some annotated.final.csv
 তুমি কে চিনলাম নাতো,,,,Sarcastic_negative,0.4906210222985252,manual,True,before_election,1,Before Election some annotated.final.csv
 জিলাপি আছে নাকি?,,,,Negative,0.3840043469924593,auto_second_pass_kept,True,after_election,2,After Election.annotated.final.csv
-"Anayet Ahamed: জি ভাই, পুরো ইফতারের সামগ্রী ছিল!!",,,,Sarcastic_negative,0.3658751541779687,auto_second_pass_kept,True,after_election,2,After Election.annotated.final.csv
+"[name removed]: জি ভাই, পুরো ইফতারের সামগ্রী ছিল!!",,,,Sarcastic_negative,0.3658751541779687,auto_second_pass_kept,True,after_election,2,After Election.annotated.final.csv
 দাঁড়িপাল্লার জয় হবে ইনশাআল্লাহ।,,,,Positive,0.6719670649890155,model_autofill,False,after_election,2,After Election.annotated.final.csv
 "হ, ঈদের দিন আজ।",,,,Sarcastic_negative,0.3301117669670215,auto_second_pass_kept,True,after_election,2,After Election.annotated.final.csv
 সবার আগে বাংলাদেশ।,,,,Positive,0.8256836474469921,model_autofill,False,after_election,2,After Election.annotated.final.csv
@@ -4671,7 +4671,7 @@ Go to India and meet with sekh hasina,Dhaka,,,Neutral,0.4663269379980966,model,T
 দাউদকান্দি হতে প্রেসিডেন্ট হবে বলে রাখলাম,Dhaka,,,Neutral,0.6824402806697006,model,False,after_election,2,post_election_data_updated_with_location_09_march.annotated.completed.csv
 """BNP, do the needful asap""",Dhaka,Chittagong,Lakshmipur,Sarcastic_negative,0.4621607850553525,model,True,after_election,2,post_election_data_updated_with_location_09_march.annotated.completed.csv
 খেলা যে চলছে কোন লেভেলে,Bogura,Bogra,,Sarcastic_negative,0.5495739102958527,model,False,after_election,2,post_election_data_updated_with_location_09_march.annotated.completed.csv
-পৃথিবীর এমন কেউ কি নাই একটা জীবন বাচাতে কিছু টাকা দিয়ে পাশে দারানোর মতো ।বিকাশ ০১৭৪৭০১০৪৩৭। plz plz,Dhaka,,,Sarcastic_negative,0.525120106105792,model,False,after_election,2,post_election_data_updated_with_location_09_march.annotated.completed.csv
+পৃথিবীর এমন কেউ কি নাই একটা জীবন বাচাতে কিছু টাকা দিয়ে পাশে দারানোর মতো ।বিকাশ [phone removed]। plz plz,Dhaka,,,Sarcastic_negative,0.525120106105792,model,False,after_election,2,post_election_data_updated_with_location_09_march.annotated.completed.csv
 আমার মনে হয় সবচেয়ে অকেজো রাষ্টপতি তিনি,Chittagong,Brahmanbaria,,Negative,0.4835848956240257,model,True,after_election,2,post_election_data_updated_with_location_09_march.annotated.completed.csv
 Faaaaaahhhhh,Dhaka,,,Sarcastic_negative,0.4308803822535048,model,True,after_election,2,post_election_data_updated_with_location_09_march.annotated.completed.csv
 আলহামদুলিল্লাহ,Chittagong,,,Positive,0.6961564278676875,model,False,after_election,2,post_election_data_updated_with_location_09_march.annotated.completed.csv
@@ -7320,7 +7320,7 @@ dekha jabe .oti vokti chorer lokkhon,,,,Sarcastic_negative,0.4664921692375348,mo
 Ekhon amra ki korbo,,,,Sarcastic_negative,0.4881812768605092,model_autofill,True,after_forming_government,3,After Forming Government.annotated.final.csv
 মহিলারা কি কবর জিয়ারত করতে পারে?,,,,Sarcastic_negative,0.5162578400936806,model_autofill,False,after_forming_government,3,After Forming Government.annotated.final.csv
 So ki koram?,,,,Sarcastic_negative,0.4610471612774859,model_autofill,True,after_forming_government,3,After Forming Government.annotated.final.csv
-ফেমেলি।কাট্।দেবেনআামার।নাম।সাজাহান।সরকার আমার।মোবাইল নামবার ০১৩০৩৯৩৪৭৫৮,,,,Negative,0.6416581730410849,model_autofill,False,after_forming_government,3,After Forming Government.annotated.final.csv
+ফেমেলি।কাট্।দেবেনআামার।নাম।[name removed] আমার।মোবাইল নামবার [phone removed],,,,Negative,0.6416581730410849,model_autofill,False,after_forming_government,3,After Forming Government.annotated.final.csv
 আলহামদুলিল্লাহ,,,,Positive,0.6938070689355245,model_autofill,False,after_forming_government,3,After Forming Government.annotated.final.csv
 বিরোধীদল মুনাকিফরা নাকি শপথ নিবে না...!,,,,Negative,0.3171079937708587,auto_second_pass_kept,True,after_forming_government,3,After Forming Government.annotated.final.csv
 পাকিস্থান চলে যাবে নাকি?,,,,Sarcastic_negative,0.3404572860300743,auto_second_pass_kept,True,after_forming_government,3,After Forming Government.annotated.final.csv
@@ -7332,7 +7332,7 @@ Allahummaa Amin,,,,Positive,0.3121490041293366,auto_second_pass_kept,True,after_
 Benomro Sroddha,,,,Sarcastic_negative,0.373328497556958,auto_second_pass_kept,True,after_forming_government,3,After Forming Government.annotated.final.csv
 Ameen,,,,Sarcastic_negative,0.38187633167285,auto_second_pass_kept,True,after_forming_government,3,After Forming Government.annotated.final.csv
 আল্লাহ ওয়াস্তে রোযায় ইফতার সেহেরীর জন্য সাহায্য করেন।বৃদ্ধ বাবা মা সহ আমরা সবাই রোযা থাকি।আল্লাহ কসম ঘরে চালও নাই শুধু ভাত খেয়ে রোযা রাখার।দয়া করেন ভাই মিথ্যা বললে আল্লাহ যেন আপনাদের পাপ আমার মাথায় দেয় আর আমার নেক আমল আপনাদের দেয়। ভাই আপনারত রোযায় দান সদকাহ করেন আল্লাহ ওয়াস্তে আমা বাবা মা কে ইফতার সেহির করাবেন।,,,,Negative,0.5347104213602241,model_autofill,False,after_forming_government,3,After Forming Government.annotated.final.csv
-বিকাশ ও নগদ নাম্বার 01731825118,,,,Sarcastic_negative,0.4076407262345654,model_autofill,True,after_forming_government,3,After Forming Government.annotated.final.csv
+বিকাশ ও নগদ নাম্বার [phone removed],,,,Sarcastic_negative,0.4076407262345654,model_autofill,True,after_forming_government,3,After Forming Government.annotated.final.csv
 সারাজিবন কৃতক্ষ থাকব ভাই।এক্সিটেন্ডে আমার এক পা কাটা আরেক পায় রড ভরা কোন কাজ করতে পারিনা।আমি আপনাদের কাছে সাহায্য না চাইলে রাস্তায় গিয়ে হাত পাততে হবে চক্ষু লজ্জায় তাও পারিনা। বৃদ্ধ বাবা মা ও বাচ্চাদের কষ্ট আর কান্না আর সইতে পারিনা। ভাই দান সদকাহ যাকাত হলেও ভাই হিসাবে সাহায্য করেন।,,,,Negative,0.3114651620025179,auto_second_pass_kept,True,after_forming_government,3,After Forming Government.annotated.final.csv
 Amiin Amiin,,,,Sarcastic_negative,0.4262774765565443,model_autofill,True,after_forming_government,3,After Forming Government.annotated.final.csv
 Ameen Summa Ameen,,,,Sarcastic_negative,0.3951713060959486,auto_second_pass_kept,True,after_forming_government,3,After Forming Government.annotated.final.csv

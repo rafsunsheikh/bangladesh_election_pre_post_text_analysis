@@ -3,9 +3,9 @@ after_election,Chattogram,Dhaka,102
 after_election,Dhaka,Gazipur,97
 after_election,Barishal,Dhaka,88
 after_election,Dhaka,Rangpur,64
-after_election,Chattogram,Noakhali,53
+after_election,Dhaka,Mymensingh,56
+after_election,Chattogram,Noakhali,54
 after_election,Dhaka,Khulna,52
-after_election,Dhaka,Mymensingh,51
 after_election,Barishal,Bhola,41
 after_election,Dhaka,Pabna,38
 after_election,Jessore,Khulna,38
@@ -25,13 +25,13 @@ after_election,Dhaka,Rajshahi,23
 after_election,Brahmanbaria,Dhaka,20
 after_election,Dhaka,Kushtia,20
 after_election,Bhola,Dhaka,19
+after_election,Bogura,Dhaka,18
 after_election,Dhaka,Madaripur,18
 after_election,Khulna,Satkhira,18
 after_election,Chattogram,Cumilla,17
 after_election,Dhaka,Sirajganj,17
-after_election,Bogura,Dhaka,15
+after_election,Dhaka,Narayanganj,15
 after_election,Mymensingh,Sherpur,15
-after_election,Dhaka,Narayanganj,14
 after_election,Dhaka,Noakhali,14
 after_election,Dhaka,Lakshmipur,13
 after_election,Chattogram,Cox's Bazar,12
@@ -51,9 +51,7 @@ after_election,Chattogram,Sylhet,8
 after_election,Dhaka,Naogaon,8
 after_election,Dhaka,Netrokona,8
 after_election,Dhaka,Rajbari,8
-after_election,Dhaka,ময়মনসিংহ,8
 after_election,Sunamganj,Sylhet,8
-after_election,Bogura,বগুড়া,7
 after_election,Dhaka,Kurigram,7
 after_election,Dhaka,Patuakhali,7
 after_election,Dhaka,Shariatpur,7
@@ -68,17 +66,14 @@ after_election,Dhaka,Sherpur,6
 after_election,Dhaka,পাবনা,6
 after_election,Gazipur,Rangpur,6
 after_election,Nilphamari,Rangpur,6
-after_election,Noakhali,নোয়াখালী,6
 after_election,Pabna,Rajshahi,6
 after_election,Barishal,ভোলা,5
 after_election,Chattogram,Feni,5
 after_election,Chattogram,Rajshahi,5
-after_election,Chattogram,নোয়াখালী,5
 after_election,Dhaka,Narail,5
 after_election,Dhaka,ফরিদপুর,5
 after_election,Jashore,Khulna,5
 after_election,Kurigram,Rangpur,5
-after_election,Mymensingh,ময়মনসিংহ,5
 after_election,Naogaon,Rajshahi,5
 after_election,Sylhet,মৌলভীবাজার,5
 after_election,Sylhet,সুনামগঞ্জ,5
@@ -88,6 +83,7 @@ after_election,Barishal,Gazipur,4
 after_election,Barishal,Patuakhali,4
 after_election,Bhola,ভোলা,4
 after_election,Bogura,Rajshahi,4
+after_election,Bogura,Rangpur,4
 after_election,Chattogram,Khulna,4
 after_election,Chattogram,Narayanganj,4
 after_election,Chattogram,Patuakhali,4
@@ -99,7 +95,6 @@ after_election,Dhaka,Jashore,4
 after_election,Dhaka,Lalmonirhat,4
 after_election,Dhaka,Magura,4
 after_election,Dhaka,Sunamganj,4
-after_election,Dhaka,বগুড়া,4
 after_election,Dinajpur,Rangpur,4
 after_election,Gaibandha,Rangpur,4
 after_election,Gazipur,Mymensingh,4
@@ -110,7 +105,6 @@ after_election,Rangpur,নীলফামারী,4
 after_election,Bagerhat,Chattogram,3
 after_election,Barishal,Cumilla,3
 after_election,Barishal,Narayanganj,3
-after_election,Bogura,Rangpur,3
 after_election,Chattogram,Pirojpur,3
 after_election,Chattogram,Rangpur,3
 after_election,Cox's Bazar,Rajshahi,3
@@ -143,6 +137,7 @@ after_election,Barishal,Pirojpur,2
 after_election,Barishal,Rangpur,2
 after_election,Barishal,বরগুনা,2
 after_election,Bhola,Chattogram,2
+after_election,Bogura,Mymensingh,2
 after_election,Bogura,Sherpur,2
 after_election,Brahmanbaria,Narayanganj,2
 after_election,Brahmanbaria,ব্রাহ্মণবাড়িয়া,2
@@ -189,10 +184,8 @@ after_election,Rajshahi,নওগাঁ,2
 after_election,Rajshahi,নরসিংদী,2
 after_election,Rangpur,Sylhet,2
 after_election,Rangpur,Thakurgaon,2
-after_election,Rangpur,বগুড়া,2
 after_election,Sunamganj,সুনামগঞ্জ,2
 after_election,Sylhet,নরসিংদী,2
-after_election,বগুড়া,ময়মনসিংহ,2
 after_election,Bagerhat,গোপালগঞ্জ,1
 after_election,Bagerhat,পিরোজপুর,1
 after_election,Bandarban,Barishal,1
@@ -255,8 +248,8 @@ after_election,Chuadanga,Thakurgaon,1
 after_election,Cox's Bazar,Cumilla,1
 after_election,Cox's Bazar,Gazipur,1
 after_election,Cox's Bazar,Moulvibazar,1
+after_election,Cox's Bazar,Narayanganj,1
 after_election,Cox's Bazar,Sirajganj,1
-after_election,Cox's Bazar,নারায়ণগঞ্জ,1
 after_election,Cox's Bazar,নীলফামারী,1
 after_election,Cumilla,Dinajpur,1
 after_election,Cumilla,Khulna,1
@@ -273,7 +266,6 @@ after_election,Dhaka,Rangamati,1
 after_election,Dhaka,খাও হালুয়া,1
 after_election,Dhaka,গাইবান্ধা,1
 after_election,Dhaka,টাঙ্গাইল,1
-after_election,Dhaka,নারায়ণগঞ্জ,1
 after_election,Dhaka,নেত্রকোনা,1
 after_election,Dhaka,পঞ্চগড়,1
 after_election,Dhaka,পটুয়াখালী,1
@@ -347,7 +339,6 @@ after_election,Kushtia,Tangail,1
 after_election,Kushtia,ঝিনাইদহ,1
 after_election,Kushtia,সাতক্ষীরা,1
 after_election,Lakshmipur,Sylhet,1
-after_election,Lakshmipur,নোয়াখালী,1
 after_election,Lakshmipur,হবিগঞ্জ,1
 after_election,Lalmonirhat,লালমনিরহাট,1
 after_election,Magura,Pirojpur,1
@@ -410,10 +401,10 @@ after_election,পাবনা,ফরিদপুর,1
 after_election,সাতক্ষীরা,সুনামগঞ্জ,1
 after_forming_government,Chattogram,Dhaka,62
 after_forming_government,Dhaka,Gazipur,62
-after_forming_government,Chattogram,Noakhali,44
+after_forming_government,Chattogram,Noakhali,45
 after_forming_government,Barishal,Dhaka,42
 after_forming_government,Dhaka,Khulna,41
-after_forming_government,Dhaka,Mymensingh,37
+after_forming_government,Dhaka,Mymensingh,40
 after_forming_government,Dhaka,Rangpur,30
 after_forming_government,Dhaka,Pabna,27
 after_forming_government,Dhaka,Kishoreganj,25
@@ -424,19 +415,19 @@ after_forming_government,Dhaka,Faridpur,18
 after_forming_government,Dhaka,Jamalpur,16
 after_forming_government,Dhaka,Narayanganj,16
 after_forming_government,Dhaka,Narsingdi,16
+after_forming_government,Dhaka,Noakhali,16
 after_forming_government,Chattogram,Lakshmipur,15
 after_forming_government,Khulna,Satkhira,15
-after_forming_government,Dhaka,Noakhali,14
 after_forming_government,Dhaka,Tangail,14
 after_forming_government,Chattogram,Cumilla,13
 after_forming_government,Dhaka,Kushtia,13
+after_forming_government,Bogura,Dhaka,12
 after_forming_government,Dhaka,Lakshmipur,12
 after_forming_government,Dhaka,Munshiganj,12
 after_forming_government,Dhaka,Rajshahi,12
 after_forming_government,Dhaka,Sirajganj,12
 after_forming_government,Dhaka,Feni,11
 after_forming_government,Khulna,Kushtia,11
-after_forming_government,Bogura,Dhaka,10
 after_forming_government,Chandpur,Chattogram,10
 after_forming_government,Chandpur,Dhaka,10
 after_forming_government,Chattogram,Cox's Bazar,10
@@ -456,7 +447,6 @@ after_forming_government,Dhaka,Sylhet,8
 after_forming_government,Khulna,Magura,8
 after_forming_government,Gazipur,Mymensingh,7
 after_forming_government,Barishal,Gazipur,6
-after_forming_government,Bogura,বগুড়া,6
 after_forming_government,Chattogram,Khulna,6
 after_forming_government,Dhaka,Dinajpur,6
 after_forming_government,Dhaka,Gopalganj,6
@@ -468,6 +458,7 @@ after_forming_government,Dhaka,পাবনা,5
 after_forming_government,Dhaka,ফরিদপুর,5
 after_forming_government,Bagerhat,Dhaka,4
 after_forming_government,Barishal,Patuakhali,4
+after_forming_government,Bogura,Rangpur,4
 after_forming_government,Chattogram,Mymensingh,4
 after_forming_government,Dhaka,Jhenaidah,4
 after_forming_government,Dhaka,Madaripur,4
@@ -475,13 +466,11 @@ after_forming_government,Dhaka,Magura,4
 after_forming_government,Dhaka,Shariatpur,4
 after_forming_government,Khulna,যশোর,4
 after_forming_government,Nilphamari,Rangpur,4
-after_forming_government,Noakhali,নোয়াখালী,4
 after_forming_government,Pabna,Rajshahi,4
 after_forming_government,Barguna,Dhaka,3
 after_forming_government,Barishal,Chattogram,3
 after_forming_government,Bogura,Khulna,3
 after_forming_government,Bogura,Rajshahi,3
-after_forming_government,Bogura,Rangpur,3
 after_forming_government,Chandpur,চাঁদপুর,3
 after_forming_government,Chattogram,Feni,3
 after_forming_government,Chattogram,Gazipur,3
@@ -494,9 +483,6 @@ after_forming_government,Dhaka,চাঁদপুর,3
 after_forming_government,Dhaka,জামালপুর,3
 after_forming_government,Dhaka,ঝিনাইদহ,3
 after_forming_government,Dhaka,নাটোর,3
-after_forming_government,Dhaka,নোয়াখালী,3
-after_forming_government,Dhaka,বগুড়া,3
-after_forming_government,Dhaka,ময়মনসিংহ,3
 after_forming_government,Dinajpur,দিনাজপুর,3
 after_forming_government,Gazipur,Pabna,3
 after_forming_government,Gazipur,Sirajganj,3
@@ -524,6 +510,7 @@ after_forming_government,Chattogram,চাঁদপুর,2
 after_forming_government,Chattogram,নরসিংদী,2
 after_forming_government,Chuadanga,Dhaka,2
 after_forming_government,Cumilla,Lakshmipur,2
+after_forming_government,Cumilla,Noakhali,2
 after_forming_government,Dhaka,Gaibandha,2
 after_forming_government,Dhaka,Joypurhat,2
 after_forming_government,Dhaka,Lalmonirhat,2
@@ -596,7 +583,6 @@ after_forming_government,Chattogram,Madaripur,1
 after_forming_government,Chattogram,Narail,1
 after_forming_government,Chattogram,Rajshahi,1
 after_forming_government,Chattogram,ঠাকুরগাঁও,1
-after_forming_government,Chattogram,নোয়াখালী,1
 after_forming_government,Chattogram,পাবনা,1
 after_forming_government,Cox's Bazar,Dinajpur,1
 after_forming_government,Cox's Bazar,Gazipur,1
@@ -608,13 +594,11 @@ after_forming_government,Cox's Bazar,Pabna,1
 after_forming_government,Cox's Bazar,দিনাজপুর,1
 after_forming_government,Cumilla,Khulna,1
 after_forming_government,Cumilla,Kushtia,1
+after_forming_government,Cumilla,Mymensingh,1
 after_forming_government,Cumilla,Narayanganj,1
-after_forming_government,Cumilla,Noakhali,1
 after_forming_government,Cumilla,কুষ্টিয়া,1
 after_forming_government,Cumilla,ঠাকুরগাঁও,1
-after_forming_government,Cumilla,নোয়াখালী,1
 after_forming_government,Cumilla,পঞ্চগড়,1
-after_forming_government,Cumilla,ময়মনসিংহ,1
 after_forming_government,Dhaka,Habiganj,1
 after_forming_government,Dhaka,Kurigram,1
 after_forming_government,Dhaka,Rajbari,1
@@ -623,7 +607,6 @@ after_forming_government,Dhaka,কুড়িগ্রাম,1
 after_forming_government,Dhaka,গোপালগঞ্জ,1
 after_forming_government,Dhaka,চাঁপাইনবাবগঞ্জ,1
 after_forming_government,Dhaka,চুয়াডাঙ্গা,1
-after_forming_government,Dhaka,নারায়ণগঞ্জ,1
 after_forming_government,Dhaka,পঞ্চগড়,1
 after_forming_government,Dhaka,পটুয়াখালী,1
 after_forming_government,Dhaka,পিরোজপুর,1
@@ -670,6 +653,7 @@ after_forming_government,Jessore,যশোর,1
 after_forming_government,Joypurhat,Naogaon,1
 after_forming_government,Joypurhat,যশোর,1
 after_forming_government,Khulna,Kishoreganj,1
+after_forming_government,Khulna,Mymensingh,1
 after_forming_government,Khulna,Narail,1
 after_forming_government,Khulna,Patuakhali,1
 after_forming_government,Khulna,Rajshahi,1
@@ -679,13 +663,11 @@ after_forming_government,Khulna,গাইবান্ধা,1
 after_forming_government,Khulna,চুয়াডাঙ্গা,1
 after_forming_government,Khulna,ঝিনাইদহ,1
 after_forming_government,Khulna,ভোলা,1
-after_forming_government,Khulna,ময়মনসিংহ,1
 after_forming_government,Kishoreganj,Mymensingh,1
 after_forming_government,Kushtia,Pabna,1
 after_forming_government,Kushtia,Rangpur,1
 after_forming_government,Kushtia,Satkhira,1
 after_forming_government,Kushtia,ঝিনাইদহ,1
-after_forming_government,Lakshmipur,নোয়াখালী,1
 after_forming_government,Lakshmipur,বাগেরহাট,1
 after_forming_government,Lalmonirhat,Narsingdi,1
 after_forming_government,Lalmonirhat,লালমনিরহাট,1
@@ -703,13 +685,11 @@ after_forming_government,Mymensingh,ঝিনাইদহ,1
 after_forming_government,Mymensingh,নরসিংদী,1
 after_forming_government,Mymensingh,শেরপুর,1
 after_forming_government,Naogaon,নওগাঁ,1
-after_forming_government,Narayanganj,নারায়ণগঞ্জ,1
 after_forming_government,Narsingdi,নরসিংদী,1
 after_forming_government,Natore,Pabna,1
 after_forming_government,Natore,নাটোর,1
 after_forming_government,Netrokona,Sylhet,1
 after_forming_government,Pabna,নরসিংদী,1
-after_forming_government,Panchagarh,বগুড়া,1
 after_forming_government,Patuakhali,ঝিনাইদহ,1
 after_forming_government,Pirojpur,পিরোজপুর,1
 after_forming_government,Rajshahi,Rangpur,1
@@ -717,7 +697,6 @@ after_forming_government,Rajshahi,কুষ্টিয়া,1
 after_forming_government,Rajshahi,চাঁপাইনবাবগঞ্জ,1
 after_forming_government,Rajshahi,ঠাকুরগাঁও,1
 after_forming_government,Rajshahi,নওগাঁ,1
-after_forming_government,Rajshahi,বগুড়া,1
 after_forming_government,Rangamati,Rangpur,1
 after_forming_government,Rangamati,নরসিংদী,1
 after_forming_government,Rangamati,রাঙ্গামাটি,1
@@ -729,12 +708,10 @@ after_forming_government,Rangpur,ঠাকুরগাঁও,1
 after_forming_government,Rangpur,দিনাজপুর,1
 after_forming_government,Rangpur,নরসিংদী,1
 after_forming_government,Rangpur,পাবনা,1
-after_forming_government,Rangpur,বগুড়া,1
 after_forming_government,Rangpur,রাঙ্গামাটি,1
 after_forming_government,Rangpur,লালমনিরহাট,1
 after_forming_government,Satkhira,শরীয়তপুর,1
 after_forming_government,Sirajganj,Sylhet,1
-after_forming_government,Sylhet,বগুড়া,1
 after_forming_government,Sylhet,ভোলা,1
 after_forming_government,Tangail,টাঙ্গাইল,1
 after_forming_government,Tangail,নরসিংদী,1

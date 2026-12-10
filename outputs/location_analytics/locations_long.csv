@@ -85,7 +85,7 @@ after_forming_government,2586,সারজিছের কথা ঠিক আ�
 after_forming_government,2587,এটা সেই ছেলে না যে আমার বঙ্গবন্ধু আমার বঙ্গবন্ধু বলে গলার টিস্যু ছিড়ে ফেলতো?,negative,0.6726689899193411,provided,Dhaka,1,Dhaka
 after_forming_government,2588,তোমার বঙ্গবন্ধুকে নিয়ে তেল দেয়া বক্তব্য কিন্তু শুনেছি!,negative,0.539120377066431,provided,Dhaka,1,Dhaka
 after_forming_government,2589,বাচা একটা চাটাচাটি না করলে উপরে উঠা যায় না।উপরে উঠতে হলে নেতার জুতা চাটতে হয়। সেই জন্য প্রধানমন্ত্রী গাড়ি পিছনে দৌড়ানো লাগে।বুঝছো সারজিস,positive,0.3487491923725255,provided,Dhaka,1,Dhaka
-after_forming_government,2590,তাহলে তোমার পিছে দৌড়াবে নাকি?,negative,0.4876254432754772,provided,নোয়াখালী,1,নোয়াখালী
+after_forming_government,2590,তাহলে তোমার পিছে দৌড়াবে নাকি?,negative,0.4876254432754772,provided,নোয়াখালী,1,Noakhali
 after_forming_government,2591,তোমার পেছনে দৌড়ালে কি খুশি হতে।,negative,0.5944478419764349,provided,Dhaka,1,Dhaka
 after_forming_government,2592,তুই ১৬ মাস কার গাড়ির পেছনে দৌড়ে ছিলে?,negative,0.5241940396014134,provided,Sylhet,1,Sylhet
 after_forming_government,2593,আমার বঙ্গবন্ধু বলে তেলবাজী করা সারজিদ আলমের কষ্ট হওয়াটাই স্বাভাবিক,negative,0.3308537081374629,provided,সিলেট,1,Sylhet
@@ -118,7 +118,7 @@ after_forming_government,2619,জ্বালারে জ্বালা অন
 after_forming_government,2620,Tor bada oii joggota nai Togo any koyta kormi acy ncp …,sarcastic_negative,0.3791833318167687,provided,কিশোরগঞ্জ,1,কিশোরগঞ্জ
 after_forming_government,2621,কেন রে তুই দৌড়াতে চাইছিলি পারিস নাই সেজন্য তোর এতো কষ্ট???,sarcastic_negative,0.5707555814280374,provided,Jashore,1,Jashore
 after_forming_government,2622,আসলে দেখলে খারাপই লাগে,sarcastic_negative,0.4048733889956846,provided,Sylhet,1,Sylhet
-after_forming_government,2623,আমাকেও দেয়,negative,0.7665607771991066,provided,নোয়াখালী,1,নোয়াখালী
+after_forming_government,2623,আমাকেও দেয়,negative,0.7665607771991066,provided,নোয়াখালী,1,Noakhali
 after_forming_government,2624,হাতে বিস্কুট থাকলে কুকুর তো পিছে পিছে দৌড়াবেই,sarcastic_negative,0.3907583896930632,provided,Dhaka,1,Dhaka
 after_forming_government,2625,"""শরীর চর্চা করছে,এটা স্বাভাবিক ব্যাপার,এ নিয়ে বলার কি আছে",negative,0.5735774097350125,provided,Rangpur,1,Rangpur
 after_forming_government,2626,দৌড় প্রতিযোগিতা প্রথম হইতে ছায় রাকিব চাচা,negative,0.3917493111682639,provided,Narail,1,Narail
@@ -194,12 +194,12 @@ after_forming_government,2695,আমাকেও,negative,0.7499732965776817,pro
 after_forming_government,2696,"""চিন্তা করা যায় মানুষ কি লেবেলের দলান্ধ হতে পারে ? সে কিন্তু খারাপ কিছু বলে নাই অথচ তাদের কাছে খুব খারাপ লাগতেছে , কারন এরা চা…",negative,0.5499133491450531,provided,Dhaka,1,Dhaka
 after_forming_government,2697,আহ্ সোনা কষ্ট হচ্ছে বুঝি,sarcastic_negative,0.4075161589653818,provided,Chittagong,1,Chattogram
 after_forming_government,2698,আসোলেই,neutral,0.3992121087853892,provided,Dhaka,1,Dhaka
-after_forming_government,2699,টুপি কই ভাস্তে,negative,0.402207632564102,provided,বগুড়া,1,বগুড়া
+after_forming_government,2699,টুপি কই ভাস্তে,negative,0.402207632564102,provided,বগুড়া,1,Bogura
 after_forming_government,2700,হুম। তুমি দৌড়াতে না পেরে যে কষ্ট পেয়েছ। বুঝতে পারছি।,sarcastic_negative,0.3925744637629835,provided,Dhaka,1,Dhaka
 after_forming_government,2701,"""জমিদার, মহাসুখের শেষ হলে সবকিছুতেই কষ্ট হয়। আমরা বুঝি ছাত্রলীগের এজেন্ট যখন বসুযোগ নিয়ে জুলাই এজেন্ট হয়ে যায়, আমাদেরও হাঁসি পায়",negative,0.5310370317559759,provided,Dhaka,1,Dhaka
 after_forming_government,2702,Jomider er nati nki bole apne?,neutral,0.5286194913077142,provided,Dhaka,1,Dhaka
 after_forming_government,2703,তুমি দৌড়াতে চাও নাকি,sarcastic_negative,0.5844740301622956,provided,Dhaka,1,Dhaka
-after_forming_government,2704,সাবেক ছাএলীগ নাকি?,sarcastic_negative,0.3416055150017286,provided,ময়মনসিংহ,1,ময়মনসিংহ
+after_forming_government,2704,সাবেক ছাএলীগ নাকি?,sarcastic_negative,0.3416055150017286,provided,ময়মনসিংহ,1,Mymensingh
 after_forming_government,2705,দৌড়ায় ক্যান,sarcastic_negative,0.3881710005509613,provided,Tangail,1,Tangail
 after_forming_government,2706,একটা গাড়ি কিনে দেন,sarcastic_negative,0.5439489576632047,provided,কিশোরগঞ্জ,1,কিশোরগঞ্জ
 after_forming_government,2707,ও্যার বিচার আগোত হওয়া লাগবে,negative,0.3696598066266887,provided,Dhaka,1,Dhaka
@@ -251,7 +251,7 @@ after_forming_government,2752,এটা একটু বেশি হয়ে �
 after_forming_government,2753,Fahim Khan,sarcastic_negative,0.4886418978413492,provided,Dhaka,1,Dhaka
 after_forming_government,2754,তুই কি করতি মনে আছে!!!,sarcastic_negative,0.5488575339319431,provided,Sylhet,1,Sylhet
 after_forming_government,2755,আমায় বিনোদন দায়,negative,0.5944664867003759,provided,বরিশাল,1,Barishal
-after_forming_government,2756,"""নেতার ছেলে নেতা হবেন।আর কর্মীরা হবেন পরিচ্ছন্নতা কর্মী ।নেতার ছেলে নেতা হবে, আর মাঠে যারা কাজ করে তারা সারাজীবন কর্মীই থেকে …",neutral,0.5562649569683183,provided,বগুড়া,1,বগুড়া
+after_forming_government,2756,"""নেতার ছেলে নেতা হবেন।আর কর্মীরা হবেন পরিচ্ছন্নতা কর্মী ।নেতার ছেলে নেতা হবে, আর মাঠে যারা কাজ করে তারা সারাজীবন কর্মীই থেকে …",neutral,0.5562649569683183,provided,বগুড়া,1,Bogura
 after_forming_government,2757,ছাত্রদল সভাপতি না ও চামচা,sarcastic_negative,0.4747693868045115,provided,সাতক্ষীরা,1,সাতক্ষীরা
 after_forming_government,2758,তুমি দৌড়াতে চাও? সরকারি কাজের বাইরে দলীয় কার্যক্রমে ছাত্রদল আসবে এটাই স্বাভাবিক।,negative,0.4913251699855825,provided,Chittagong,1,Chattogram
 after_forming_government,2759,কেনো তোমারও কি ইচ্ছা করে নাকি!!,sarcastic_negative,0.3637404271628994,provided,Dhaka,1,Dhaka
@@ -275,7 +275,7 @@ after_forming_government,2776,ওরে জালা অন্তর জাল�
 after_forming_government,2777,এখন যদি একটা মার্সিডিজ গাড়ি নিয়ে ঘুরতো তাইলে বলতেন যে এত টাকা কই পাইসে আর এখন দেওরা তারপর আপনাদের সমস্যা,sarcastic_negative,0.3661505586640736,provided,Dhaka,1,Dhaka
 after_forming_government,2778,লুঙ্গির নিচে থাকতে পারলে আরাম লাগে,negative,0.3779648674565549,provided,Chittagong,1,Chattogram
 after_forming_government,2779,প্রধানমন্ত্রী পিছে দৌড়াবে না ছাত্রদলের পোলা তাহলে তুমি দৌড়াবে তার পিছে,sarcastic_negative,0.2928673593765594,provided,Dhaka,1,Dhaka
-after_forming_government,2780,তুমিতো জমিদারের নাতি তারে একটা গাড়ী কিনে দাও,sarcastic_negative,0.5400094455982252,provided,নোয়াখালী,1,নোয়াখালী
+after_forming_government,2780,তুমিতো জমিদারের নাতি তারে একটা গাড়ী কিনে দাও,sarcastic_negative,0.5400094455982252,provided,নোয়াখালী,1,Noakhali
 after_forming_government,2781,তুই দৌড়াতে শুরু কর,positive,0.5114105426789592,provided,Comilla,1,Cumilla
 after_forming_government,2782,ভালো,sarcastic_negative,0.3633850741123154,provided,Dhaka,1,Dhaka
 after_forming_government,2783,আপনার কষ্ট পাওয়া দেখে আমরাও কষ্ট পাচ্ছি,sarcastic_negative,0.4180210828784085,provided,Chittagong,1,Chattogram
@@ -478,7 +478,7 @@ after_forming_government,2979,তাতে তোর কি? সে তোদে
 after_forming_government,2980,হিরো আলমকে ছাড়িয়ে সেফুদার কাতারে চলে যাচ্ছে আমাদের জমিদার এর নাতি।,negative,0.5433266493192344,provided,Dhaka,1,Dhaka
 after_forming_government,2981,বাদ দেন ভাই যে যেমনে শান্তি আদায় করে নিতে পারে,positive,0.3969716457781818,provided,চাঁদপুর,1,চাঁদপুর
 after_forming_government,2982,"""আমাকে ও কষ্ট দেয়, ১৭বছর তুই কার গাড়ির পেছনে দৌড়ায়ছিলী,…",negative,0.6044603340715882,provided,Dhaka,1,Dhaka
-after_forming_government,2983,যে দৌড়াচ্ছে তার কোন সমস্যা নেই মাথাব্যথা নেই কিন্তু সাবেক ছাত্রলীগের চামচার কিসের সমস্যা,sarcastic_negative,0.4287621914660003,provided,বগুড়া,1,বগুড়া
+after_forming_government,2983,যে দৌড়াচ্ছে তার কোন সমস্যা নেই মাথাব্যথা নেই কিন্তু সাবেক ছাত্রলীগের চামচার কিসের সমস্যা,sarcastic_negative,0.4287621914660003,provided,বগুড়া,1,Bogura
 after_forming_government,2984,রাজাকার দুই প্রকার: ৭১ সালের ৯ মাসের পাকিস্তানি রাজাকার আর ৭১ পরবর্তী ৫৫ বছরের ভারতীয় দালাল রাজাকার! কারা দেশের জন্য বেশী ক্ষতিকর?,negative,0.5451142293227853,provided,নওগাঁ,1,নওগাঁ
 after_forming_government,2985,এখন কি.? বলতে চাও.! প্রধানমন্ত্রী ছাত্র দলের সভাপতির পিছে দৌড়াবে।,positive,0.4445587670918299,provided,Dhaka,1,Dhaka
 after_forming_government,2986,"""ছাত্রদল তাদের নেতার গাড়ির পিছনে দৌড়াবে নাকি সামনে দৌড়াবে নাকি হেঁটে যাবে সেটা তাদের ব্যাপার তোর কষ্টের কারনতো বুঝলাম না,,নাকি তোদের জ্বলছে?",negative,0.3863762437797288,provided,Dhaka,1,Dhaka
@@ -517,7 +517,7 @@ after_forming_government,3018,এই ছেলে গুলো দেশ কে 
 after_forming_government,3019,তুই কোন চ্যাটের বাল হরিদাষ পাল বে?,sarcastic_negative,0.4425567478921542,provided,Dhaka,1,Dhaka
 after_forming_government,3020,"""ওটা দৌড় না পাগলা, ওটা তেলবাজি",sarcastic_negative,0.597551003223849,provided,Dhaka,1,Dhaka
 after_forming_government,3021,তেল মারা বোঝ মনু,sarcastic_negative,0.4867208729838238,provided,Dhaka,1,Dhaka
-after_forming_government,3022,তরে কষ্ট দিলে তাহলে কাল থেকে তুই দৌড়া গা …,negative,0.5332615077703403,provided,নারায়ণগঞ্জ,1,নারায়ণগঞ্জ
+after_forming_government,3022,তরে কষ্ট দিলে তাহলে কাল থেকে তুই দৌড়া গা …,negative,0.5332615077703403,provided,নারায়ণগঞ্জ,1,Narayanganj
 after_forming_government,3023,"""তুড়া তুই বাকশালি,বেশি নাটক করিস না,পরে প্যান্ট খুলে পড়বে",negative,0.3868392731191985,provided,চট্টগ্রাম,1,Chattogram
 after_forming_government,3024,ভিপি সাদিকের দাঁড়িপাল্লার পিছনে দৌড়ানো কষ্ট দেয় না?,neutral,0.3217243045281475,provided,বরগুনা,1,বরগুনা
 after_forming_government,3025,"""কেনো গো,, তুমি যে ছাত্র লীগের লুঙ্গির নিচে লুকিয়ে ছিলে",sarcastic_negative,0.5079084018814173,provided,বাগেরহাট,1,বাগেরহাট
@@ -878,7 +878,7 @@ after_forming_government,3379,পাগলের ও হাসি পাওয�
 after_forming_government,3380,Md. Mahmudul Islam Hope Less Munarul টিক আছে,negative,0.3750161802281576,provided,Dhaka,1,Dhaka
 after_forming_government,3381,জোরে বলেন ঠিক কিনা,positive,0.5614298204589795,provided,ফরিদপুর,1,ফরিদপুর
 after_forming_government,3382,"""মানুষ মারিও না ভাই এমনি বুঝিয়ে নিও যে আমরা প্রতিবন্ধী আমাদের কর্ম নাই দেন, মানুষ মারলে তাদের পরিবার সন্তান আছে কষ্ট পাবে""",negative,0.7918625168991604,provided,গোপালগঞ্জ,1,গোপালগঞ্জ
-after_forming_government,3383,ঠিক আছে ভাই,negative,0.4479119474559059,provided,নোয়াখালী,1,নোয়াখালী
+after_forming_government,3383,ঠিক আছে ভাই,negative,0.4479119474559059,provided,নোয়াখালী,1,Noakhali
 after_forming_government,3384,"""হ ভাই, আপনারা তো কোঠায় এগিয়ে আছেন আর আমরা জনগণ সব হরিদাস পাল!""",sarcastic_negative,0.4681678790352278,provided,Dhaka,1,Dhaka
 after_forming_government,3385,ওর কথায় যুক্তি আছে,positive,0.5142876955360652,provided,Chandpur,1,Chandpur
 after_forming_government,3386,দেশটা না খেলে কি হবে।,neutral,0.9960400051356626,provided,Dhaka,1,Dhaka
@@ -950,7 +950,7 @@ after_forming_government,3451,খাও ভাই খেয়ে সব ছা�
 after_forming_government,3452,বন্ধু প্লিজ ওদের সামলা S A Raju,sarcastic_negative,0.7448225953496772,provided,Sylhet,1,Sylhet
 after_forming_government,3453,লিগ্যাল কথা,positive,0.8732384135237123,provided,Dhaka,1,Dhaka
 after_forming_government,3454,Thik,sarcastic_negative,0.4578527769100103,provided,Dhaka,1,Dhaka
-after_forming_government,3455,ঠিক ই বলছে,negative,0.389517816861862,provided,বগুড়া,1,বগুড়া
+after_forming_government,3455,ঠিক ই বলছে,negative,0.389517816861862,provided,বগুড়া,1,Bogura
 after_forming_government,3456,"""খারে খা, খাওয়ার জন্যেই এ দুনিয়া""",sarcastic_negative,0.3394943549340561,provided,Chittagong,1,Chattogram
 after_forming_government,3457,Agula kotha theke ase??,sarcastic_negative,0.4092028809907899,provided,চাঁদপুর,1,চাঁদপুর
 after_forming_government,3458,হ দরকার হইলে রাস্তা ইট খুলে বাড়ি করবো তারপর ও খাবো,positive,0.3698390718659988,provided,Dhaka,1,Dhaka
@@ -1060,7 +1060,7 @@ after_forming_government,3561,তাও পেট টা ভর,sarcastic_negati
 after_forming_government,3562,সমঝোতা গো।,sarcastic_negative,0.3925034692907795,provided,Dhaka,1,Dhaka
 after_forming_government,3563,খাবার মানুষের মৌলিক অধিকার,positive,0.3181452919733314,provided,Dhaka,1,Dhaka
 after_forming_government,3564,আমার বাসাতে এক হালি ডিম পাঠান ভাই। কারণ ৫ তারিখে আমিও পতাকা নিয়ে মাঠে ছিলাম....,negative,0.7231531208355209,provided,Dhaka,1,Dhaka
-after_forming_government,3565,সাব্বাস বেটা...!! এ হুয়া না বাথ...!!,sarcastic_negative,0.4054580622839443,provided,নোয়াখালী,1,নোয়াখালী
+after_forming_government,3565,সাব্বাস বেটা...!! এ হুয়া না বাথ...!!,sarcastic_negative,0.4054580622839443,provided,নোয়াখালী,1,Noakhali
 after_forming_government,3566,এইটাই প্ল্যান,sarcastic_negative,0.454960463283081,provided,Dhaka,1,Dhaka
 after_forming_government,3567,ঠিকই তো বলেছে এটাকে আবার নিউজ করার কি আছে? ১৭ বছর কিছু খেতে দেইনি এখন একটু সুযোগ পাইছে তার পেছনেও সাংবাদিক কেনো? চাদাবাজদের…,sarcastic_negative,0.389310141862103,provided,Chittagong,1,Chattogram
 after_forming_government,3568,Eigula dhore drain er pani khaoyanu dorkar.,sarcastic_negative,0.4097831629572959,provided,Dhaka,1,Dhaka
@@ -1289,7 +1289,7 @@ after_forming_government,3790,"""জি বস, আপনি যেহেতু 
 after_forming_government,3791,Khao kew na korbe na,neutral,0.5575130939358022,provided,Dhaka,1,Dhaka
 after_forming_government,3792,"""প্রথমে ভেবেছিলাম এটা সজিব ওয়াজেদ জয়,পরে লেখা দেখে বুঝতে পারি,সেচ্ছাসেবক নেতা।""",negative,0.4020191104278863,provided,Dhaka,1,Dhaka
 after_forming_government,3793,রোজা কি বেশি লেগেছে রে ল্যাসপেন্সার।,sarcastic_negative,0.5530203977197398,provided,Dhaka,1,Dhaka
-after_forming_government,3794,Well- done boy,sarcastic_negative,0.3309985530519814,provided,ময়মনসিংহ,1,ময়মনসিংহ
+after_forming_government,3794,Well- done boy,sarcastic_negative,0.3309985530519814,provided,ময়মনসিংহ,1,Mymensingh
 after_forming_government,3795,সমঝোতার মাধ্যমে খাবেন,sarcastic_negative,0.5330100528569921,provided,Barisal,1,Barishal
 after_forming_government,3796,"""হ্যা, তাইতো!""",negative,0.6465289979516092,provided,Barisal,1,Barishal
 after_forming_government,3797,এখন ঠিক আছে,positive,0.366041197573301,provided,Dhaka,1,Dhaka
@@ -1365,7 +1365,7 @@ after_forming_government,3866,তাহলে আমাদের গ্রাম
 after_forming_government,3867,খেলা হবে আওয়ামীলীগের বি টিম,neutral,0.8677250797606244,provided,ভোলা,1,ভোলা
 after_forming_government,3868,বেশি খেও না ভাই পেট খারাপ করতে পারে সাথে ওরস্যালাইন রাইখো,sarcastic_negative,0.5204598209911274,provided,Dhaka,1,Dhaka
 after_forming_government,3869,সংসার চালাতে হবে ত,neutral,0.9933529113513012,provided,Satkhira,1,Satkhira
-after_forming_government,3870,অবশ্যই আপনাদের খাওয়ার অধিকার আছে ব্রিজের রড খুলে ও খেতে পারবেন।,sarcastic_negative,0.5751157480123487,provided,ময়মনসিংহ,1,ময়মনসিংহ
+after_forming_government,3870,অবশ্যই আপনাদের খাওয়ার অধিকার আছে ব্রিজের রড খুলে ও খেতে পারবেন।,sarcastic_negative,0.5751157480123487,provided,ময়মনসিংহ,1,Mymensingh
 after_forming_government,3871,সুন্দর বন্টন,sarcastic_negative,0.6801013986985568,provided,ঢাকা,1,Dhaka
 after_forming_government,3872,বাশ,sarcastic_negative,0.3634372179758903,provided,Dhaka,1,Dhaka
 after_forming_government,3873,ঠিক বলেছেন,positive,0.6588824296459878,provided,কিশোরগঞ্জ,1,কিশোরগঞ্জ
@@ -1445,7 +1445,7 @@ after_forming_government,3946,এই হলুদ মিডিয়া গু�
 after_forming_government,3947,জী অবশ্যই!,sarcastic_negative,0.5122682176305419,provided,Dhaka,1,Dhaka
 after_forming_government,3948,এরকম নেতা থাকলে দলকে ডোবাতে বেশি সময় লাগবে না,negative,0.354421155085255,provided,Dhaka,1,Dhaka
 after_forming_government,3949,সমঝোতা করে খাবে নাকি সমঝোতা ছাড়াই?,positive,0.5682398740056486,provided,Lalmonirhat,1,Lalmonirhat
-after_forming_government,3950,জুলাই খুব নিকটে,negative,0.4456032969744209,provided,বগুড়া,1,বগুড়া
+after_forming_government,3950,জুলাই খুব নিকটে,negative,0.4456032969744209,provided,বগুড়া,1,Bogura
 after_forming_government,3951,দেখেন যা ভালো মনে করেন!,positive,0.3932280058447867,provided,Dhaka,1,Dhaka
 after_forming_government,3952,আমরাও চাই সমঝোতার ভিত্তিতে হাটঘাট দখলে নেওয়া হোক,negative,0.5294999283678945,provided,Barishal,1,Barishal
 after_forming_government,3953,তাহলে ভাই বাজারের পাবলিক টয়লেট গুলো যেন বাদ না যায।সেগুলো কিন্তু খেতে হবে ভাই,neutral,0.7918429464682244,provided,Dhaka,1,Dhaka
@@ -1463,7 +1463,7 @@ after_forming_government,3964,সমোযোতা,sarcastic_negative,0.4703111
 after_forming_government,3965,Kulaggar bnp er 12 bajaba ok police a daoya hok,sarcastic_negative,0.3718329977457949,provided,রাজশাহী,1,Rajshahi
 after_forming_government,3966,"""সেটাই,""",sarcastic_negative,0.4540946686682417,provided,Dhaka,1,Dhaka
 after_forming_government,3967,"""এগুলো সমঝোতা ভিত্তিতে হয়েছে, সমস্যা নেই""",sarcastic_negative,0.2957998737719153,provided,Barisal,1,Barishal
-after_forming_government,3968,Sohomot Neta,sarcastic_negative,0.4362631620208106,provided,নোয়াখালী,1,নোয়াখালী
+after_forming_government,3968,Sohomot Neta,sarcastic_negative,0.4362631620208106,provided,নোয়াখালী,1,Noakhali
 after_forming_government,3969,খাওন আর খাওন,sarcastic_negative,0.4160140008980113,provided,Khulna,1,Khulna
 after_forming_government,3970,সব খাওয়া বেশি করে খাও ছায়া বেঁচে ফেলে দাও,positive,0.3028719393949666,provided,Dhaka,1,Dhaka
 after_forming_government,3971,এখন আবার বহিষ্কার নাটক চলবে।,sarcastic_negative,0.3513879757267957,provided,Dhaka,1,Dhaka
@@ -1487,7 +1487,7 @@ after_forming_government,3988,আচ্ছা খাইয়েন,sarcastic_ne
 after_forming_government,3989,ঠিক বলছেন,positive,0.3336788491378427,provided,Comilla,1,Cumilla
 after_forming_government,3990,"""খাইতে,খাইতে আবার বমি করে দিতে হবে।""",neutral,0.4501497747272399,provided,Chittagong,1,Chattogram
 after_forming_government,3991,যেটা ভালো মনে করো ।,positive,0.4244593287199224,provided,Chandpur,1,Chandpur
-after_forming_government,3992,Masallah,positive,0.3713914341078177,provided,বগুড়া,1,বগুড়া
+after_forming_government,3992,Masallah,positive,0.3713914341078177,provided,বগুড়া,1,Bogura
 after_forming_government,3993,এই খুশিতে আমার বন্ধুরা বলছে একটা ইফতার পার্টি দিতে কিন্তু আমি ব্যস্ত থাকার কারণে ওদের সবাইকে বলে দিছি ইফতার পার্টিতে ঈদের পরে দিব ফ্রি হয়ে ।,negative,0.7942313646602094,provided,Dhaka,1,Dhaka
 after_forming_government,3994,পুরা দেশটাই খাবেন,sarcastic_negative,0.4752096798242112,provided,Chittagong,1,Chattogram
 after_forming_government,3995,সঠিক চালিয়ে যান,neutral,0.466744031657721,provided,Netrokona,1,Netrokona
@@ -5517,7 +5517,7 @@ after_election,2111,সংসদে যেমন দেরি করে গে�
 after_election,2112,একে মন্ত্রনালয়ে মানায় না একে মানাই জোর করে ক্ষমতা নেওয়ার আন্দোলনে,sarcastic_negative,0.4788080843687745,provided,Dhaka,1,Dhaka
 after_election,2113,হেতেনের জন্ম শুক্কুরে শুক্কুরে আট সে মুক্তিযোদ্ধা মন্ত্রী হয় কেন কিভাবে?,sarcastic_negative,0.8061021564917681,provided,Barisal,1,Barishal
 after_election,2114,জনাব ২০২৮ সাল পর্যন্ত ইনশাআল্লাহ,positive,0.5412750896307011,provided,Dhaka,1,Dhaka
-after_election,2115,এ কি মন্ত্রী হবার যোগ্য?,neutral,0.9471554728865296,provided,বগুড়া,1,বগুড়া
+after_election,2115,এ কি মন্ত্রী হবার যোগ্য?,neutral,0.9471554728865296,provided,বগুড়া,1,Bogura
 after_election,2116,মুক্তিযুদ্ধ কি উনি কি এটা জানে.?,negative,0.5148466681002688,provided,Dhaka,1,Dhaka
 after_election,2117,এহন সবাই বইয়ে জিয়া পরিবারের মুক্তিযুদ্ধের ইতিহাস পড়বো,negative,0.7982051794649859,provided,Dhaka,1,Dhaka
 after_election,2118,ঘেরাও করে মুক্তিযুদ্ধে সফল হয়েছিল বাংলাদেশ,positive,0.4611430768647432,provided,Tangail,1,Tangail
@@ -5618,7 +5618,7 @@ after_election,2212,শেষ যুদ্ধ টা রে ও খাইয়�
 after_election,2213,ওর দাদা দেখেছে মুক্তিযুদ্ধ? ওকে দিছে মুক্তিযুদ্ধ মন্ত্রনালয় এর দায়িত্ব,sarcastic_negative,0.5537528833235481,provided,Dhaka,1,Dhaka
 after_election,2214,মুক্তিযোদ্ধার হোগামারা সারা,sarcastic_negative,0.6059008536444288,provided,Khulna,1,Khulna
 after_election,2215,Or vhason er speech sunle jei freedom fighters ra becha ase shock kheye more jba,sarcastic_negative,0.5275866723523367,provided,Dhaka,1,Dhaka
-after_election,2216,"""কয় পরে সেও জাতির কাছে বলবে, সেও ৭১ রে যুদ্ধ করেছে""",negative,0.4366068381250032,provided,ময়মনসিংহ,1,ময়মনসিংহ
+after_election,2216,"""কয় পরে সেও জাতির কাছে বলবে, সেও ৭১ রে যুদ্ধ করেছে""",negative,0.4366068381250032,provided,ময়মনসিংহ,1,Mymensingh
 after_election,2217,খেলা হবে নিরাপদে,neutral,0.8689175225211951,provided,Rangpur,1,Rangpur
 after_election,2218,nogor daddy,sarcastic_negative,0.468250396806592,provided,Rajshahi,1,Rajshahi
 after_election,2219,এই কি মুক্তিযোদ্ধা? না,negative,0.7584167236508977,provided,Dhaka,1,Dhaka
@@ -5921,7 +5921,7 @@ after_election,2515,"""বাংলাদেশের প্রত্যেক�
 after_election,2516,সে তো একটা পাগল,sarcastic_negative,0.6079964541214261,provided,Dhaka,1,Dhaka
 after_election,2517,Mohammad Sohag o to gherao montronaloyer daitto pawar kotha..o to se kaje dokkho,neutral,0.7546612548912047,provided,Dhaka,1,Dhaka
 after_election,2518,এইসব আবালও এমপি মন্ত্রী হয়,sarcastic_negative,0.642385055321095,provided,Dhaka,1,Dhaka
-after_election,2519,"""ভাইয়ার বউ যে কুখ্যাত রাজাকারের মেয়ে, সেটা জানেন আপনারা?""",sarcastic_negative,0.6101128713758623,provided,নোয়াখালী,1,নোয়াখালী
+after_election,2519,"""ভাইয়ার বউ যে কুখ্যাত রাজাকারের মেয়ে, সেটা জানেন আপনারা?""",sarcastic_negative,0.6101128713758623,provided,নোয়াখালী,1,Noakhali
 after_election,2520,প্রতিবন্ধি,sarcastic_negative,0.4660286099484427,provided,চাঁদপুর,1,চাঁদপুর
 after_election,2521,চোদনা,negative,0.526877837179024,provided,Dhaka,1,Dhaka
 after_election,2522,এই পাগল,negative,0.7114425870876859,provided,Dhaka,1,Dhaka
@@ -5945,7 +5945,7 @@ after_election,2539,ভোট চোর মন্ত্রণালয়ের 
 after_election,2540,ইশরাক আছে না ইশরাক এর আব্বায় মুক্তি যুদ্ধ দেখছে কি না সন্দেহ আর এই বাচ্চা কে দিছে মুক্তি যুদ্ধ বিষয় মন্ত্রী,negative,0.610009016777465,provided,Dhaka,1,Dhaka
 after_election,2541,জামাত শিবিরকে সরাসরি রাজাকার বলার পাশ পেয়ে গেল,negative,0.721507904068665,provided,Dhaka,1,Dhaka
 after_election,2542,তোদের মত মিডিয়া দেখলে হাসি পায়,negative,0.6199627883362072,provided,Dhaka,1,Dhaka
-after_election,2543,৭১ এর বিরোধীতাকারী পেতাত্বাদের গায়ে জ্বলা তঙ্ক শুরু হয়ে গেছে,sarcastic_negative,0.4628969688027716,provided,বগুড়া,1,বগুড়া
+after_election,2543,৭১ এর বিরোধীতাকারী পেতাত্বাদের গায়ে জ্বলা তঙ্ক শুরু হয়ে গেছে,sarcastic_negative,0.4628969688027716,provided,বগুড়া,1,Bogura
 after_election,2544,এ ভোট চোর কি মন্ত্রী হবার যোগ্য?,neutral,0.9312698929699248,provided,ভোলা,1,ভোলা
 after_election,2545,"""আমি নতুন এই কনসেপ্ট নিয়ে কাজ করছি যেখানে কোনো ডিজাইনই রিপিট হবে না। যারা ইউনিক কিছু পরতে ভালোবাসেন, তারা চাইলে আমার ল্যাব ঘুরে আসতে পারেন:""",negative,0.7976743716107718,provided,Dhaka,1,Dhaka
 after_election,2546,"""ইশরাকের মধ্যে এমন কি পাইছে তারেক সাহেব, বুজলাম না! একবার মেয়র পদে আবার সংসদ সদস্য এখন মন্ত্রী, ওর যোগ্যতাটা কি? ওর বাবা বড় রাজ…""",negative,0.5272296744504313,provided,Dhaka,1,Dhaka
@@ -6395,7 +6395,7 @@ after_election,2989,জিব্বা কি আছে নাকি শেষ?,
 after_election,2990,Veery Good,sarcastic_negative,0.4146276795977892,provided,Khulna,1,Khulna
 after_election,2991,আহারে ঈদের নামাজ পরার সুযোগটাও পাবেনা মনে হয়,sarcastic_negative,0.683419944770016,provided,Chittagong,1,Chattogram
 after_election,2992,"""সবই ম্যাপ অনুযায়ী হচ্ছে,প্রথমত সাধারণ ছাত্র সমাজ অতঃপর বৈষম্য বিরোধী হয়ে জোট অতঃপর ১৫ বছরের প্রতিষ্ঠিত সরকার প্রশাসন এবং দেশ…""",negative,0.4265324968628063,provided,Khulna,1,Khulna
-after_election,2993,আয় হায় ধরায় দিলো,sarcastic_negative,0.443255911295477,provided,নোয়াখালী,1,নোয়াখালী
+after_election,2993,আয় হায় ধরায় দিলো,sarcastic_negative,0.443255911295477,provided,নোয়াখালী,1,Noakhali
 after_election,2994,সেই দুঃখ দিয়েই দিল পরকীয়ায় লাভ হলো না,negative,0.5414416943487157,provided,কুষ্টিয়া,1,কুষ্টিয়া
 after_election,2995,Akdom thik ache,sarcastic_negative,0.6249481437291395,provided,Comilla,1,Cumilla
 after_election,2996,"""তেলে মনে হয় ভেজাল ছিলো,,,ঠিক মতো মারতে পারে নাই।""",negative,0.4949786722783134,provided,Dhaka,1,Dhaka
@@ -6499,7 +6499,7 @@ after_election,3093,ওনি ঈদ করে যাবেন আর কি,pos
 after_election,3094,সাবাস ব্যারিস্টার শাহরিয়ার,negative,0.4537730753676791,provided,Khulna,1,Khulna
 after_election,3095,আহা.... বেচারা মাখন দিয়েও কাজ হলোনা।,sarcastic_negative,0.5659226770609375,provided,Chittagong,1,Chattogram
 after_election,3096,"""ঠিক মত তেল মারতে পারে নাই, কোথায় যেন কমতি ছিলো""",negative,0.7041531135894639,provided,Mymensingh,1,Mymensingh
-after_election,3097,Thik ace,sarcastic_negative,0.4610665992035801,provided,ময়মনসিংহ,1,ময়মনসিংহ
+after_election,3097,Thik ace,sarcastic_negative,0.4610665992035801,provided,ময়মনসিংহ,1,Mymensingh
 after_election,3098,দালালি করে ও শেষ রক্ষা হলো না,negative,0.5967157751579274,provided,Chattogram,1,Chattogram
 after_election,3099,চুপ্পুকে ধরে এবার চুপনি দাও।,sarcastic_negative,0.4334289840079325,provided,Dhaka,1,Dhaka
 after_election,3100,কিন্তু কেনো??? কি কম ছিলো তার??,negative,0.4179186919956981,provided,Chittagong,1,Chattogram
@@ -6532,7 +6532,7 @@ after_election,3126,আসল খেলা খেলার জন্যই আ�
 after_election,3127,প্রফেসর ডক্টর মোহাম্মদ ইউনুসকে রাষ্ট্রপতি হিসেবে করলে শুধু বিএনপির যে ভালো হবে তা না সারা বাংলাদেশের ভালো হবে,neutral,0.7192346720177161,provided,Dhaka,1,Dhaka
 after_election,3128,মাঝখান দিয়ে nice and attractive ইন্টারভিউ দিয়ে সব খবর দিয়ে গেলো !! So cute.,sarcastic_negative,0.5463803192028712,provided,Dhaka,1,Dhaka
 after_election,3129,জামাতি নোটিশ এখন মার্কেট অচল।,positive,0.4933098945268669,provided,Dhaka,1,Dhaka
-after_election,3130,"""কমপক্ষে ৬ মাস পর বা পূর্ণ সময় পার করে রাষ্ট্রপতি পরিবর্তন করতে হবে, এর আগে নয়। এটাই বিএনপির সিদ্ধান্ত গ্রহণ করা উচিত।""",negative,0.6109771407031134,provided,ময়মনসিংহ,1,ময়মনসিংহ
+after_election,3130,"""কমপক্ষে ৬ মাস পর বা পূর্ণ সময় পার করে রাষ্ট্রপতি পরিবর্তন করতে হবে, এর আগে নয়। এটাই বিএনপির সিদ্ধান্ত গ্রহণ করা উচিত।""",negative,0.6109771407031134,provided,ময়মনসিংহ,1,Mymensingh
 after_election,3131,আমি আছি ফ্রি,negative,0.5845668611683255,provided,Dhaka,1,Dhaka
 after_election,3132,আমি হবো ইনশাআল্লাহ,positive,0.7541005670059328,provided,Dhaka,1,Dhaka
 after_election,3133,জামাতের ঘুম হারাম হয়ে গেছে নাকি।,sarcastic_negative,0.6759484812959228,provided,Dhaka,1,Dhaka
@@ -6632,7 +6632,7 @@ after_election,3226,কাজ হইলো নারেহ দাদু,sarcasti
 after_election,3227,নাটক মাইনষকে বুঝে,sarcastic_negative,0.7776491335994664,provided,ভোলা,1,ভোলা
 after_election,3228,"""আহ,! চাচা,চেটেও লাভ হলো না""",sarcastic_negative,0.5283279577258791,provided,Bogura,1,Bogura
 after_election,3229,মন ভেঙ্গে দিয়ে গেলো সে সামনে দিয়ে.......,sarcastic_negative,0.7035897818717808,provided,Dhaka,1,Dhaka
-after_election,3230,শাহরিয়ার কে? পালাবে কোথায়…,negative,0.4221040017883746,provided,নোয়াখালী,1,নোয়াখালী
+after_election,3230,শাহরিয়ার কে? পালাবে কোথায়…,negative,0.4221040017883746,provided,নোয়াখালী,1,Noakhali
 after_election,3231,মামা খেলা তো শুরু হয়ে গেছে,sarcastic_negative,0.6694000976601095,provided,সিলেট,1,Sylhet
 after_election,3232,Hedar July,neutral,0.4639440195384955,provided,Chittagong,1,Chattogram
 after_election,3233,লাল বাতি জলছে,sarcastic_negative,0.4685027426748753,provided,Sylhet,1,Sylhet
@@ -6698,10 +6698,10 @@ after_election,3292,ইনশাআল্লাহ,positive,0.8930134989711059,p
 after_election,3293,Good,sarcastic_negative,0.4146276795977892,provided,Habiganj,1,Habiganj
 after_election,3294,চুপ্পু,sarcastic_negative,0.4201389057138315,provided,Chittagong,1,Chattogram
 after_election,3295,জাতিসংঘের চাপ হয়তো রাষ্ট্রপতি ডঃ ইউনুসকে দিতে হবে নয়তো পদত্যাগ করতে হবে প্রধানমন্ত্রীর,neutral,0.8381066775863456,provided,Dhaka,1,Dhaka
-after_election,3296,এটাই তারেক রহমান। আমরা বগুড়ার মানুষ আমরা আমাদের ভাইয়াকে হারে হারে চিনি। …,negative,0.8802288227767444,provided,বগুড়া,1,বগুড়া
+after_election,3296,এটাই তারেক রহমান। আমরা বগুড়ার মানুষ আমরা আমাদের ভাইয়াকে হারে হারে চিনি। …,negative,0.8802288227767444,provided,বগুড়া,1,Bogura
 after_election,3297,আলহামদুলিল্লাহ,positive,0.6961564278676875,provided,Dhaka,1,Dhaka
 after_election,3298,সঠিক,neutral,0.4634152989233688,provided,Chittagong,1,Chattogram
-after_election,3299,ইশরাক কে রাষ্ট্রপতি হিসেবে দেখতে চাই,sarcastic_negative,0.4011150426142391,provided,নোয়াখালী,1,নোয়াখালী
+after_election,3299,ইশরাক কে রাষ্ট্রপতি হিসেবে দেখতে চাই,sarcastic_negative,0.4011150426142391,provided,নোয়াখালী,1,Noakhali
 after_election,3300,নতুন রাষ্ট্রপ্রতি ড মুহাম্মদ ইউনুস হবেন,neutral,0.5059366719381998,provided,Feni,1,Feni
 after_election,3301,Go to India and meet with sekh hasina,neutral,0.4663269379980966,provided,Dhaka,1,Dhaka
 after_election,3302,রাষ্ট্রপতি'র মেয়াদ ২০২৮ সালের এপ্রিল পর্যন্ত আছে কারো বাবার ক্ষমতা আছে কি তাকে সরানোর??,negative,0.7128050379565107,provided,Dhaka,1,Dhaka
@@ -6718,7 +6718,7 @@ after_election,3312,"""হেলিকপ্টারের এড কেন!আ
 after_election,3313,দাউদকান্দি হতে প্রেসিডেন্ট হবে বলে রাখলাম,neutral,0.6824402806697006,provided,Dhaka,1,Dhaka
 after_election,3314,"""BNP, do the needful asap""",sarcastic_negative,0.4621607850553525,provided,Dhaka,1,Dhaka
 after_election,3315,খেলা যে চলছে কোন লেভেলে,sarcastic_negative,0.5495739102958527,provided,Bogura,1,Bogura
-after_election,3316,পৃথিবীর এমন কেউ কি নাই একটা জীবন বাচাতে কিছু টাকা দিয়ে পাশে দারানোর মতো ।বিকাশ ০১৭৪৭০১০৪৩৭। plz plz,sarcastic_negative,0.525120106105792,provided,Dhaka,1,Dhaka
+after_election,3316,পৃথিবীর এমন কেউ কি নাই একটা জীবন বাচাতে কিছু টাকা দিয়ে পাশে দারানোর মতো ।বিকাশ [phone removed]। plz plz,sarcastic_negative,0.525120106105792,provided,Dhaka,1,Dhaka
 after_election,3317,আমার মনে হয় সবচেয়ে অকেজো রাষ্টপতি তিনি,negative,0.4835848956240257,provided,Chittagong,1,Chattogram
 after_election,3318,Faaaaaahhhhh,sarcastic_negative,0.4308803822535048,provided,Dhaka,1,Dhaka
 after_election,3319,আলহামদুলিল্লাহ,positive,0.6961564278676875,provided,Chittagong,1,Chattogram
@@ -6961,7 +6961,7 @@ after_election,3555,ওরা বলবে এটা জামায়াতে
 after_election,3556,ওই কেরে চাঁদা কে চাঁদা বলে বলো সমঝতা,sarcastic_negative,0.6151156826704756,provided,Sylhet,1,Sylhet
 after_election,3557,গরম ডিম দেন,sarcastic_negative,0.4712246284917623,provided,Chittagong,1,Chattogram
 after_election,3558,চাদারে চাদা সমঝোতা,sarcastic_negative,0.4632832562651909,provided,Dhaka,1,Dhaka
-after_election,3559,এভাবে বলতে নেই,sarcastic_negative,0.4197631865071917,provided,বগুড়া,1,বগুড়া
+after_election,3559,এভাবে বলতে নেই,sarcastic_negative,0.4197631865071917,provided,বগুড়া,1,Bogura
 after_election,3560,"""চান্দা না হাদিয়া আপ্নারা বুল বুজবেন না,,""",sarcastic_negative,0.5263477395287769,provided,Sylhet,1,Sylhet
 after_election,3561,আমরা মনে হয় আর বেশি টিকতে পারবো না,negative,0.6234209182226228,provided,Lalmonirhat,1,Lalmonirhat
 after_election,3562,gorom dim deoa hok,sarcastic_negative,0.4637288343529273,provided,Dhaka,1,Dhaka
@@ -7105,17 +7105,17 @@ after_election,3700,কেন,sarcastic_negative,0.6910718565772799,provided,Dha
 after_election,3701,কড়া লেতা,sarcastic_negative,0.4112034460354685,provided,Dhaka,1,Dhaka
 after_election,3702,কোনো ছাড় হবে না। অপরাধ করলে ধরে ধরে জেলে। বর্তমান প্রধানমন্ত্রীর এইটাই নিয়ম। দলের নাম পদের নাম দিয়ে কোনো অপরাধ করলে ছাড় হবে না।,neutral,0.5287585426881165,provided,Chittagong,1,Chattogram
 after_election,3703,মাত্র শুরু করছে,negative,0.5992047324392308,provided,Dhaka,1,Dhaka
-after_election,3704,চলবেই ইনশাআল্লাহ,positive,0.8586366711306628,provided,বগুড়া,1,বগুড়া
+after_election,3704,চলবেই ইনশাআল্লাহ,positive,0.8586366711306628,provided,বগুড়া,1,Bogura
 after_election,3705,সমঝোতা ভালো হয়নি,sarcastic_negative,0.6054897052810237,provided,Khulna,1,Khulna
 after_election,3706,২০ কেজি গাজা শালা একাই কাইছে মনে হয়,sarcastic_negative,0.7563972134625224,provided,Dhaka,1,Dhaka
 after_election,3707,ভালো ছেলে রাত জেগে কেবল চাঁদা তোলার জন্য জেগে থাকে,positive,0.6168640046729249,provided,Comilla,1,Cumilla
 after_election,3708,আমাদের মির্জা ফখরুল ইসলাম সাহেব বলল তারা নাকি চাঁদাবাজ এর সাথে জড়িত না তাহলে যুবদল কোন দলের,negative,0.7690207694979706,provided,Bagerhat,1,Bagerhat
-after_election,3709,তিব্র নিন্দা ও প্রতিবাদ জানাই তার অধিকার থেকে বঞ্চিত করার জন্য,positive,0.6270527206247294,provided,ময়মনসিংহ,1,ময়মনসিংহ
+after_election,3709,তিব্র নিন্দা ও প্রতিবাদ জানাই তার অধিকার থেকে বঞ্চিত করার জন্য,positive,0.6270527206247294,provided,ময়মনসিংহ,1,Mymensingh
 after_election,3710,"""Ke bolse chada,,eytato somjota kore nicche""",sarcastic_negative,0.4926826365897537,provided,Comilla,1,Cumilla
 after_election,3711,নতুন বাংলাদেশ,positive,0.5285421695865152,provided,Dhaka,1,Dhaka
 after_election,3712,মির্জা আব্বাসের ঈদ বোনাস,negative,0.7832819436669853,provided,Dhaka,1,Dhaka
 after_election,3713,আলহামদুলিল্লাহ,positive,0.6961564278676875,provided,Dhaka,1,Dhaka
-after_election,3714,সমাজের সবার উচিত তাদের বাসায় গিয়ে চাঁদা দিয়ে আসা। তাহলে তাদের জন্য সুবিধা হবে।,neutral,0.4374786874225738,provided,বগুড়া,1,বগুড়া
+after_election,3714,সমাজের সবার উচিত তাদের বাসায় গিয়ে চাঁদা দিয়ে আসা। তাহলে তাদের জন্য সুবিধা হবে।,neutral,0.4374786874225738,provided,বগুড়া,1,Bogura
 after_election,3715,চাদা না রমজান এর হাদিয়া বাবার কাইল্কার দোকান ভাড়া তুলতেছে,negative,0.4727496042208252,provided,Dhaka,1,Dhaka
 after_election,3716,রমজান দেখি কমিয়ে দিছে রমজানে পড়ে সব জায়গায় শুরু হবে।,neutral,0.6708748800246309,provided,Rangpur,1,Rangpur
 after_election,3717,"""ওকে আটক করা মানি সমোঝতার গণতন্ত্র হরণ করা, এটা ঠিক হয়নি।""",positive,0.5304051696156056,provided,Barisal,1,Barishal
@@ -7181,7 +7181,7 @@ after_election,3776,"""বিচার হবে নাকি, জামাই �
 after_election,3777,ওরা তো এক একটা সোনার ছেলে। চাঁদা তাদের সাথে যায় না। এ হতেই পারে না। কিছু দলকানা এর চাইতে বেশি কিছু ভাবতে পারে না।,negative,0.5658955479239111,provided,Dhaka,1,Dhaka
 after_election,3778,একটু পরেই হবে নাটকের শেষ,neutral,0.5906133514977281,provided,Chittagong,1,Chattogram
 after_election,3779,খ্যাচড়া!!!,sarcastic_negative,0.4395942666896285,provided,Dhaka,1,Dhaka
-after_election,3780,সমোঝোতায়ই নিয়ে আসেন,negative,0.4512763685318796,provided,ময়মনসিংহ,1,ময়মনসিংহ
+after_election,3780,সমোঝোতায়ই নিয়ে আসেন,negative,0.4512763685318796,provided,ময়মনসিংহ,1,Mymensingh
 after_election,3781,হাদিয়া,negative,0.5787567362901818,provided,Cox's Bazar,1,Cox's Bazar
 after_election,3782,একটু সমঝোতা করলেই হতো। তাহলে আর সমস্যায় পড়তে হতো না ওই নেতাকে।,sarcastic_negative,0.4064008038869124,provided,ঢাকা,1,Dhaka
 after_election,3783,চোখ লাল কিসে ?,sarcastic_negative,0.5993083167639105,provided,Manikganj,1,Manikganj
@@ -7207,10 +7207,10 @@ after_election,3802,চাঁদা বলা যাবেনা বলুন �
 after_election,3803,এই দল থেকে এটাই আশা করা যায়,negative,0.8701557803057511,provided,Dhaka,1,Dhaka
 after_election,3804,"""শুধু আটক করতেই শুনলাম, তবে সাজা কি দিলো সেটা শুনলাম না""",sarcastic_negative,0.488765656494271,provided,Dhaka,1,Dhaka
 after_election,3805,চোখ লাল,sarcastic_negative,0.4930177857688834,provided,Chittagong,1,Chattogram
-after_election,3806,সমঝোতার মাধ্যমে চাঁদা নিছে,sarcastic_negative,0.5181013573087506,provided,বগুড়া,1,বগুড়া
+after_election,3806,সমঝোতার মাধ্যমে চাঁদা নিছে,sarcastic_negative,0.5181013573087506,provided,বগুড়া,1,Bogura
 after_election,3807,মোবাইল খুললেই এত চান্দা এত চান্দা। চান্দা জালায় মোবাইল চালাতে ইচ্ছা হচ্ছে না।,sarcastic_negative,0.8933828745451716,provided,Dhaka,1,Dhaka
 after_election,3808,******বাংলাদেশে গাঁজা বন্ধ করে দিলে । চাঁদাবাজ ও বন্দ হয়ে যাবে।,sarcastic_negative,0.6840234703046859,provided,Khulna,1,Khulna
-after_election,3809,সিদ্ধ ডিম থেরাপি দেওয়া হোক,neutral,0.6101792337137963,provided,নোয়াখালী,1,নোয়াখালী
+after_election,3809,সিদ্ধ ডিম থেরাপি দেওয়া হোক,neutral,0.6101792337137963,provided,নোয়াখালী,1,Noakhali
 after_election,3810,সামালি,sarcastic_negative,0.4494110672050871,provided,Dhaka,1,Dhaka
 after_election,3811,এখন উকিল সাহেব বলেন। এটা সমঝতা মামলা ডিস মিস। …,positive,0.5389697624259358,provided,খুলনা,1,Khulna
 after_election,3812,এতো দেখি ছেচরা এরা নেতা হয় কেমনে?,sarcastic_negative,0.7086479181271722,provided,Dhaka,1,Dhaka
@@ -7260,7 +7260,7 @@ after_election,3855,লাগারে লাগা ধান লাগা,sarca
 after_election,3856,ভোট দেব কিসে,sarcastic_negative,0.5747473083935007,provided,Dhaka,1,Dhaka
 after_election,3857,গরম ডিম তার গুহার ভিতরে ঢুকিয়ে দাও,negative,0.4105976051947594,provided,Dhaka,1,Dhaka
 after_election,3858,চাঁদা না কইয়া সমঝোতা কইলে কি হয়,sarcastic_negative,0.5873891081692202,provided,Chandpur,1,Chandpur
-after_election,3859,সমঝোতা করতে ব্যর্থ হয়েছে,sarcastic_negative,0.7645032065335534,provided,বগুড়া,1,বগুড়া
+after_election,3859,সমঝোতা করতে ব্যর্থ হয়েছে,sarcastic_negative,0.7645032065335534,provided,বগুড়া,1,Bogura
 after_election,3860,ভিখারি লাইসেন্স কি পাওয়ার যোগ্যতা রাখে না...,neutral,0.4336956091680096,provided,Dhaka,1,Dhaka
 after_election,3861,মাইরি বিএনপি তো চাঁদা তুলে না বলছে। এটা মিসটেক হয়ে গেছে বোধ হয় ।,negative,0.6933693801820632,provided,Dhaka,1,Dhaka
 after_election,3862,উট পাখির ডিম দিতে হবে তাইলে শিক্ষা হবে তাছাড়া হবে না,neutral,0.9798243342155716,provided,Dhaka,1,Dhaka
@@ -7354,7 +7354,7 @@ after_election,3949,ঠিক আছে লিডার,negative,0.5151942914512
 after_election,3950,সেটাই তো নায্য বিচার,neutral,0.4141699504768747,provided,Dhaka,1,Dhaka
 after_election,3951,খুবই ভালো সিন্ধান্ত,sarcastic_negative,0.4310508327473893,provided,Dhaka,1,Dhaka
 after_election,3952,জোরে বলেন ঠিক কিনা,positive,0.5504981587004171,provided,ফরিদপুর,1,ফরিদপুর
-after_election,3953,ঠিক আছে ভাই,negative,0.5515742049814683,provided,নোয়াখালী,1,নোয়াখালী
+after_election,3953,ঠিক আছে ভাই,negative,0.5515742049814683,provided,নোয়াখালী,1,Noakhali
 after_election,3954,দেশটা না খেলে কি হবে।,neutral,0.869387350107853,provided,Dhaka,1,Dhaka
 after_election,3955,খাই খাই,sarcastic_negative,0.4255367436195919,provided,কুমিল্লা,1,Cumilla
 after_election,3956,তাহলে আমার কি হবে?,neutral,0.833467315439323,provided,Barisal,1,Barishal
@@ -7459,7 +7459,7 @@ after_election,4054,ঠিক আছে বস,negative,0.4973561882339009,provi
 after_election,4055,আচ্ছা!,sarcastic_negative,0.44636610860743,provided,পাবনা,1,পাবনা
 after_election,4056,"""ঠিকই বলেছে সে,,,""",sarcastic_negative,0.5119862154070558,provided,Chittagong,1,Chattogram
 after_election,4057,পাবলিক টয়লেট কে খাবে?,sarcastic_negative,0.4629294762660506,provided,Dhaka,1,Dhaka
-after_election,4058,কাম খতম,sarcastic_negative,0.5734778374987839,provided,ময়মনসিংহ,1,ময়মনসিংহ
+after_election,4058,কাম খতম,sarcastic_negative,0.5734778374987839,provided,ময়মনসিংহ,1,Mymensingh
 after_election,4059,জীবনে এ ছাড়া আর কি করতে পারবেন!!!,sarcastic_negative,0.7169361176092466,provided,Cox's Bazar,1,Cox's Bazar
 after_election,4060,হালায় একদম ঠিক কতা কইছে,negative,0.5419200807257517,provided,Dhaka,1,Dhaka
 after_election,4061,বাহ্ কি সুন্দর বক্তব্য,negative,0.39996009576143,provided,Rajshahi,1,Rajshahi
@@ -7773,7 +7773,7 @@ after_election,4368,Alhamdulillah good,sarcastic_negative,0.3286613469801201,pro
 after_election,4369,মাত্র ইউনুস এর গীবত গাওয়া শুরু করছে।আর কিছু রেখে ইউনুস সাহেবের গীবত গুলা শুনা শেষ করে নিলে ভালো হত না?,negative,0.347143939233305,provided,Dhaka,1,Dhaka
 after_election,4370,কংগ্রাচুদেলেশন,sarcastic_negative,0.3168663383381851,provided,Khulna,1,Khulna
 after_election,4371,ট্রাম্প কার্ড,sarcastic_negative,0.3802747846720068,provided,Dhaka,1,Dhaka
-after_election,4372,ডঃ মোহাম্মদ ইউনুস সাহেব কে চাই,positive,0.2942950679508437,provided,বগুড়া,1,বগুড়া
+after_election,4372,ডঃ মোহাম্মদ ইউনুস সাহেব কে চাই,positive,0.2942950679508437,provided,বগুড়া,1,Bogura
 after_election,4373,Chupppu ei news deikha hege diche ami sure.. eto tel dewa eto misty misty kotha kichu e kame dilo na Kaha..,sarcastic_negative,0.3955251710844187,provided,Dhaka,1,Dhaka
 after_election,4374,বাবর কে নতুন রাস্ট্রপতি হিসেবে দেখতে চাই।।,positive,0.3506386171548358,provided,Rajshahi,1,Rajshahi
 after_election,4375,"""না, না, না,""",sarcastic_negative,0.3787836965610731,provided,Dhaka,1,Dhaka
@@ -7881,7 +7881,7 @@ after_election,4476,Ole le,sarcastic_negative,0.355680284313289,provided,Dhaka,1
 after_election,4477,@highlight তেলে কাজ হলো না,negative,0.3973741839525302,provided,Barisal,1,Barishal
 after_election,4478,রাষ্ট্রপতি বড় নাকি নোটিশদাতা বড়? রাষ্ট্রপতি বিচারের উর্ধ্বে।,negative,0.3488470589297986,provided,Dhaka,1,Dhaka
 after_election,4479,আহ এতো তেল কোথায় গিয়েছে? দলিয় লোক বসানো হবে চাচা এটা আগে বুঝে নাই।,negative,0.3473289004795976,provided,Dhaka,1,Dhaka
-after_election,4480,আরেকটি চুপ্পুই আসবে,positive,0.3352921352508399,provided,নারায়ণগঞ্জ,1,নারায়ণগঞ্জ
+after_election,4480,আরেকটি চুপ্পুই আসবে,positive,0.3352921352508399,provided,নারায়ণগঞ্জ,1,Narayanganj
 after_election,4481,অতিরিক্ত তৈল দেওয়ার কারণে পিছলে পড়ে গেলেন চুপ্পু,negative,0.3544914181634791,provided,Chittagong,1,Chattogram
 after_election,4482,Good Job,sarcastic_negative,0.3517401553603216,provided,Sirajganj,1,Sirajganj
 after_election,4483,এবার কই যাবা চুপ্পু চাহেব?,sarcastic_negative,0.3515586923994399,provided,Chittagong,1,Chattogram
@@ -7904,7 +7904,7 @@ after_election,4499,"""আরে ভাই গুজব ছড়ান ক্�
 after_election,4500,স্বাধীন সমাজ গঠনের প্রথম শর্ত হলো জ্ঞান।,positive,0.3422510371976874,provided,Dhaka,1,Dhaka
 after_election,4501,সমঝোতার ভিত্তিতে চাঁদা নেওয়ার অনুমতি আছে,negative,0.3962643676402797,provided,Dhaka,1,Dhaka
 after_election,4502,সমঝোতা হলে সমস্যা নেই,sarcastic_negative,0.3481130226120383,provided,Khulna,1,Khulna
-after_election,4503,এটা বিনপির আদশ্য। সমঝোতার ভিত্তিতে হচ্ছে কোনো সমস্যা নেই।,negative,0.3654876748648171,provided,নোয়াখালী,1,নোয়াখালী
+after_election,4503,এটা বিনপির আদশ্য। সমঝোতার ভিত্তিতে হচ্ছে কোনো সমস্যা নেই।,negative,0.3654876748648171,provided,নোয়াখালী,1,Noakhali
 after_election,4504,লেতার সেই ভাব!,sarcastic_negative,0.3768096511093934,provided,Dhaka,1,Dhaka
 after_election,4505,এগুলো জানি কি জোতা?,sarcastic_negative,0.3123290486395296,provided,বরগুনা,1,বরগুনা
 after_election,4506,প্লান বাস্তবায়ন হচ্ছে,negative,0.3707969049538162,provided,Dhaka,1,Dhaka
@@ -8134,7 +8134,7 @@ after_election,4729,এগুলি খাবার জিনিষ??,positive,0
 after_election,4730,আনোয়ার টিভির সংবাদ,negative,0.3051669550157083,provided,Dhaka,1,Dhaka
 after_election,4731,মাশাল্লাহ,negative,0.3755900515803824,provided,Chittagong,1,Chattogram
 after_election,4732,অয়,sarcastic_negative,0.3195941139906055,provided,Sylhet,1,Sylhet
-after_election,4733,ঠিক ই বলছে,negative,0.384624983967068,provided,বগুড়া,1,বগুড়া
+after_election,4733,ঠিক ই বলছে,negative,0.384624983967068,provided,বগুড়া,1,Bogura
 after_election,4734,দলকানারা এসব দেখে না?,sarcastic_negative,0.3914584539410305,provided,Dhaka,1,Dhaka
 after_election,4735,জ্বী ভাই,sarcastic_negative,0.3020009924761431,provided,ঢাকা,1,Dhaka
 after_election,4736,বাহ,sarcastic_negative,0.3782731818145049,provided,Chittagong,1,Chattogram
@@ -8262,7 +8262,7 @@ after_forming_government,2647,"""তুমি যে আপা আগা কর�
 after_forming_government,2649,মায়ের থেকে মাসির দরদ বেশি,negative,0.4588073115540427,provided,Pabna,2,Pabna
 after_forming_government,2652,ওবায়দুল কাদের বলেছিল খালি দৌড়াচ্ছে,positive,0.5812698647281835,provided,Chittagong,2,Chattogram
 after_forming_government,2653,সারা জীবন মন্ত্রীর পিছনে দাঁড়িয়ে থাকা মানুষ আজ কি বলে,sarcastic_negative,0.3016541356131491,provided,Gazipur,2,Gazipur
-after_forming_government,2654,সারজিস আবার সংসদ সদস্য কবে হলো? নিউজে তাই লেখা,sarcastic_negative,0.5271215308450146,provided,বগুড়া,2,বগুড়া
+after_forming_government,2654,সারজিস আবার সংসদ সদস্য কবে হলো? নিউজে তাই লেখা,sarcastic_negative,0.5271215308450146,provided,বগুড়া,2,Bogura
 after_forming_government,2655,একটু চাটা চাটি না করলে কি আর হয়,positive,0.3043877460508923,provided,Pabna,2,Pabna
 after_forming_government,2658,উড়িষ্যার তেল মারে,sarcastic_negative,0.3185752061450689,provided,Mymensingh,2,Mymensingh
 after_forming_government,2659,আসলেই তার কোন মূল্যেই নাই,negative,0.3629058761505773,provided,Jamalpur,2,Jamalpur
@@ -8559,7 +8559,7 @@ after_forming_government,3216,কেন নয় সবি তো তোমা�
 after_forming_government,3217,"""হাট ঘাট ওর বাবা তৈরি করেছে, তাই সমঝোতার মাধ্যমে খাবে ।""",positive,0.3521991575136429,provided,Chittagong,2,Chattogram
 after_forming_government,3218,চিন্তা চেতনায় ধ্যানে জ্ঞানে খাওয়া ছাড়া কথা নাই,positive,0.4215020499807994,provided,Noakhali,2,Noakhali
 after_forming_government,3219,কথায় যুক্তি আছে,positive,0.5140668708429393,provided,Barisal,2,Barishal
-after_forming_government,3221,তাই বলে রাতের বেলা মানুষ চোখে সানগ্লাস দেয়,positive,0.5568586987094688,provided,ময়মনসিংহ,2,ময়মনসিংহ
+after_forming_government,3221,তাই বলে রাতের বেলা মানুষ চোখে সানগ্লাস দেয়,positive,0.5568586987094688,provided,ময়মনসিংহ,2,Mymensingh
 after_forming_government,3222,"""হাটের ইট, মাঠের পানি, লগে লেট্টিনের গুও খাইছ""",sarcastic_negative,0.4764876043482736,provided,Kishoreganj,2,Kishoreganj
 after_forming_government,3224,অলরেডি খাওয়া শুরু হয়েছে গুরু।,sarcastic_negative,0.3816183356615414,provided,Narsingdi,2,Narsingdi
 after_forming_government,3225,খায়ে নে বেশি করে কিছু পর ডাবল দিতে হবে,neutral,0.5476022212769619,provided,Gazipur,2,Gazipur
@@ -8843,7 +8843,7 @@ after_forming_government,3731,ঘাট খাবে ভালো কথা হ�
 after_forming_government,3732,Nice & Attractive,sarcastic_negative,0.3920193186441402,provided,Noakhali,2,Noakhali
 after_forming_government,3734,এটা তাদের অধিকার,negative,0.4565940580387989,provided,Jashore,2,Jashore
 after_forming_government,3735,ঠিক ঠিক আপনার খাবেন না তো কি জনগণ খাবে,sarcastic_negative,0.8368264245783954,provided,Barishal,2,Barishal
-after_forming_government,3739,টয়লেট যাইবো কে,sarcastic_negative,0.4175501908324884,provided,ময়মনসিংহ,2,ময়মনসিংহ
+after_forming_government,3739,টয়লেট যাইবো কে,sarcastic_negative,0.4175501908324884,provided,ময়মনসিংহ,2,Mymensingh
 after_forming_government,3740,পিলার খা,sarcastic_negative,0.3387523746306399,provided,Kishoreganj,2,Kishoreganj
 after_forming_government,3741,সমঝোতায় খেয়ে নিও,sarcastic_negative,0.3778740179558607,provided,Rajshahi,2,Rajshahi
 after_forming_government,3743,"""টয়লেটও খাবেন, নিষেধ করছে কে।""",negative,0.5231939317872032,provided,Barisal,2,Barishal
@@ -9050,7 +9050,7 @@ after_forming_government,4134,"""প্লিজ,হাসনাবাদ বা
 after_forming_government,4136,Jara chilo na tader o kiso dien ja e hok tara o to dol kore ... Mile mise khan deshtake,neutral,0.5931715622661973,provided,Chittagong,2,Chattogram
 after_forming_government,4137,"""মাঠ-ঘাটে গরুর গু,ছাগলের লাদি,পাগলের হাগুও থাকে""",sarcastic_negative,0.5274033959727215,provided,Sirajganj,2,Sirajganj
 after_forming_government,4146,এরা তো দেশের গর্ভধারিনী ছেলে,sarcastic_negative,0.6165766458297737,provided,Comilla,2,Cumilla
-after_forming_government,4147,এখানে কোনো মুক্তিযোদ্ধাদের খুজি পাওয়া যাচ্ছে না। তাদের কোনো খোজ থাকলে জানাবেন।,negative,0.3843012549678428,provided,বগুড়া,2,বগুড়া
+after_forming_government,4147,এখানে কোনো মুক্তিযোদ্ধাদের খুজি পাওয়া যাচ্ছে না। তাদের কোনো খোজ থাকলে জানাবেন।,negative,0.3843012549678428,provided,বগুড়া,2,Bogura
 after_forming_government,4148,জি তাই হবে নেতা,neutral,0.990012192033005,provided,Khulna,2,Khulna
 after_forming_government,4149,"""১৭ বছর ধরে রোজা, ইফতার করতে হবে এখন উড়াধূরা...!!!""",neutral,0.4385269966730856,provided,Dhaka,2,Dhaka
 after_forming_government,4151,মারজুক রাসেল নাকি এইটা,sarcastic_negative,0.5423380811862105,provided,Natore,2,Natore
@@ -10923,7 +10923,7 @@ after_election,2098,Manush kuje painai,sarcastic_negative,0.446958159785358,prov
 after_election,2101,বাংলাদেশ জাতীয়তাবাদী সাইবার দল নাটোর জেলা শাখার পক্ষ থেকে প্রানঢালা শুভেচ্ছা ও অভিনন্দন শুভ কামনা অবিরাম …,negative,0.4556317034494584,provided,Natore,2,Natore
 after_election,2104,মুক্তিযোদ্ধা সার্টিফিকেটটাও দিয়ে দেওয়া হোক,sarcastic_negative,0.527536114771656,provided,Barguna,2,Barguna
 after_election,2113,হেতেনের জন্ম শুক্কুরে শুক্কুরে আট সে মুক্তিযোদ্ধা মন্ত্রী হয় কেন কিভাবে?,sarcastic_negative,0.8061021564917681,provided,Chandpur,2,Chandpur
-after_election,2115,এ কি মন্ত্রী হবার যোগ্য?,neutral,0.9471554728865296,provided,ময়মনসিংহ,2,ময়মনসিংহ
+after_election,2115,এ কি মন্ত্রী হবার যোগ্য?,neutral,0.9471554728865296,provided,ময়মনসিংহ,2,Mymensingh
 after_election,2119,কাচা কাজ হয়েছে,sarcastic_negative,0.6094530846901133,provided,Sylhet,2,Sylhet
 after_election,2120,ফজলু পাগলাম হয়ত ডায়রিয়া হয়েছে তাই...,sarcastic_negative,0.5828220757236364,provided,Sylhet,2,Sylhet
 after_election,2122,ঠোটে লিপস্টিক কম হয়েছে আরএকটু হলে সুন্দর লাগতো,sarcastic_negative,0.4233584673406196,provided,Gazipur,2,Gazipur
@@ -11417,7 +11417,7 @@ after_election,3198,"""ঐ আইনজীবী যখন মুক্তিয
 after_election,3199,লও টেলা কাকু,sarcastic_negative,0.5275583200446226,provided,Kishoreganj,2,Kishoreganj
 after_election,3202,"""অনেক অনেক চাটা চাটির পরেও শেষ রক্ষা হল না একসময় বি এনপির অনেক প্রিয় লোক ছিল,""",negative,0.7236402850487822,provided,Gaibandha,2,Gaibandha
 after_election,3208,good luck,sarcastic_negative,0.4146276795977892,provided,Chittagong,2,Chattogram
-after_election,3210,কে দিলো?,sarcastic_negative,0.4770085278353632,provided,বগুড়া,2,বগুড়া
+after_election,3210,কে দিলো?,sarcastic_negative,0.4770085278353632,provided,বগুড়া,2,Bogura
 after_election,3214,এটাই হয়ে থাকে,negative,0.4572462085612395,provided,Sirajganj,2,Sirajganj
 after_election,3215,অতিদ্রুত কর্যকর করতে হবে।,neutral,0.7945261384113446,provided,Khulna,2,Khulna
 after_election,3217,@Everyone,sarcastic_negative,0.4146276795977892,provided,Sylhet,2,Sylhet
@@ -11521,7 +11521,7 @@ after_election,3394,সমঝোতা কইরা নিছে নাকি �
 after_election,3398,এটাকে বলে সমঝোতা।,positive,0.5444230565877427,provided,Munshiganj,2,Munshiganj
 after_election,3399,"""কখন যে আমি ও রাস্তা চলার সময় আটক হয়ে যায়,""",negative,0.4467495953057332,provided,Dhaka,2,Dhaka
 after_election,3401,সমঝোতা করতে গিয়েছিল ভাইটি,sarcastic_negative,0.5441711849099515,provided,Gazipur,2,Gazipur
-after_election,3402,কোন এলাকার যুবদল নেতা এটা একটু ক্লিয়ার করবেন না?,negative,0.5006158587909902,provided,ময়মনসিংহ,2,ময়মনসিংহ
+after_election,3402,কোন এলাকার যুবদল নেতা এটা একটু ক্লিয়ার করবেন না?,negative,0.5006158587909902,provided,ময়মনসিংহ,2,Mymensingh
 after_election,3403,খেলা শুরু হয়ে গেছে,sarcastic_negative,0.6856096614773873,provided,Rangpur,2,Rangpur
 after_election,3404,খেলা যে চলছে কোন লেভেলের!,sarcastic_negative,0.54418546064319,provided,Barisal,2,Barishal
 after_election,3405,আচ্ছা মতো বাটাম দিয়ে লাইনে আনতে হবে!,neutral,0.5727426808490965,provided,Chittagong,2,Chattogram
@@ -12051,7 +12051,7 @@ after_election,4355,"""রাষ্ট্রপতিকে সরানো উ�
 after_election,4357,"""প্রথমত, জুলাই বাংলাদেশের সংবিধানের কিছু না। কিছু না মানে কিচ্ছু না!!! সংসদ বসলে তারপর সাংসদদের আলোচনায় বিল পাশ হলে হয়তো জুলাই সংবিধানের অংশ হতে পারে! দ্বিতীয়ত, যে আইনজীবী (?!) রাষ্ট্রপতিকে অপসারণের জন্য নোটিশ দিয়েছেন, সে নিজেই তো আইনজীবী হওয়ার যোগ্য না! ওরে সংবিধান লঙ্ঘনের দায়ে আটক করা হোক। এবং পুরো সংবিধান মুখস্থ না হওয়া পর্যন্ত আটক রাখা হোক।""",negative,0.3278934016529137,provided,Dhaka,2,Dhaka
 after_election,4358,রাষ্ট্রের গোপনীয়তা লঙ্ঘন করে এমন অথর্ব রাষ্ট্রপতি কোথাও নেই।,negative,0.3745967974006904,provided,Barisal,2,Barishal
 after_election,4359,Alhamdulillah,sarcastic_negative,0.3286613469801201,provided,Sylhet,2,Sylhet
-after_election,4362,এবার ঠিক আছে,negative,0.3133809955852041,provided,ময়মনসিংহ,2,ময়মনসিংহ
+after_election,4362,এবার ঠিক আছে,negative,0.3133809955852041,provided,ময়মনসিংহ,2,Mymensingh
 after_election,4364,শুভ বিদায় কিং কোবরা,sarcastic_negative,0.3557739676559385,provided,Mymensingh,2,Mymensingh
 after_election,4365,চাইছিল ৩ য় বার রাষ্ট্রপতি হয়ে রেকর্ড করবে,positive,0.3579476353623408,provided,Dhaka,2,Dhaka
 after_election,4366,আইলো আইলো রে রঙ্গে ভরা বৈশাখ আবার আইলো রে,negative,0.3869069024894206,provided,Chuadanga,2,Chuadanga
@@ -13137,7 +13137,7 @@ after_election,3193,"""দুই সুযোগ পেয়ে খুব ত�
 after_election,3196,মাশাআল্লাহ,negative,0.6318257397089189,provided,Barisal,3,Barishal
 after_election,3198,"""ঐ আইনজীবী যখন মুক্তিযোদ্ধা নিয়ে কটুক্তি , রাষ্ট্রপতি, ইতিহাস ঐতিহ্য নিয়ে কটুক্তি। সেজন্যে তাকে আইনের আওতায় আনা হোক।""",negative,0.544913518387765,provided,Kishoreganj,3,Kishoreganj
 after_election,3208,good luck,sarcastic_negative,0.4146276795977892,provided,Noakhali,3,Noakhali
-after_election,3210,কে দিলো?,sarcastic_negative,0.4770085278353632,provided,ময়মনসিংহ,3,ময়মনসিংহ
+after_election,3210,কে দিলো?,sarcastic_negative,0.4770085278353632,provided,ময়মনসিংহ,3,Mymensingh
 after_election,3218,শাবু ভাইরে আগে এ কইছি কম চাডেন বিপদে পরবেন,negative,0.4128529305645668,provided,Bhola,3,Bhola
 after_election,3221,কবি এখন নীরব যা বলার সংসদে গিয়ে বলবে,sarcastic_negative,0.4666123111597346,provided,Rangpur,3,Rangpur
 after_election,3225,আসলে উনি দীর্ঘ ধরে মিডিয়ায় কোন কথা বলতে পারে‌ নাই এখন হথাৎ কথা বলার শুজুক পেয়ে অতি আবেগে কি বলছে উনি বুঝতে পারে নাই…,positive,0.6501881398578091,provided,Chittagong,3,Chattogram
