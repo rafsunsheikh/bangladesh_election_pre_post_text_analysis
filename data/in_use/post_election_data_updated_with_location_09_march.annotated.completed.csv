@@ -1466,7 +1466,7 @@ Go to India and meet with sekh hasina,Dhaka,,,Neutral,0.4663269379980966,model,F
 দাউদকান্দি হতে প্রেসিডেন্ট হবে বলে রাখলাম,Dhaka,,,Neutral,0.6824402806697006,model,False
 """BNP, do the needful asap""",Dhaka,Chittagong,Lakshmipur,Sarcastic_negative,0.4621607850553525,model,False
 খেলা যে চলছে কোন লেভেলে,Bogura,Bogra,,Sarcastic_negative,0.5495739102958527,model,False
-পৃথিবীর এমন কেউ কি নাই একটা জীবন বাচাতে কিছু টাকা দিয়ে পাশে দারানোর মতো ।বিকাশ ০১৭৪৭০১০৪৩৭। plz plz,Dhaka,,,Sarcastic_negative,0.525120106105792,model,False
+পৃথিবীর এমন কেউ কি নাই একটা জীবন বাচাতে কিছু টাকা দিয়ে পাশে দারানোর মতো ।বিকাশ [phone removed]। plz plz,Dhaka,,,Sarcastic_negative,0.525120106105792,model,False
 আমার মনে হয় সবচেয়ে অকেজো রাষ্টপতি তিনি,Chittagong,Brahmanbaria,,Negative,0.4835848956240257,model,False
 Faaaaaahhhhh,Dhaka,,,Sarcastic_negative,0.4308803822535048,model,False
 আলহামদুলিল্লাহ,Chittagong,,,Positive,0.6961564278676875,model,False

@@ -1,6 +1,6 @@
 Comment,Sentiment,sentiment_confidence,sentiment_source,needs_review
 জিলাপি আছে নাকি?,Negative,0.3840043469924593,auto_second_pass_kept,False
-"Anayet Ahamed: জি ভাই, পুরো ইফতারের সামগ্রী ছিল!!",Sarcastic_negative,0.3658751541779687,auto_second_pass_kept,False
+"[name removed]: জি ভাই, পুরো ইফতারের সামগ্রী ছিল!!",Sarcastic_negative,0.3658751541779687,auto_second_pass_kept,False
 দাঁড়িপাল্লার জয় হবে ইনশাআল্লাহ।,Positive,0.6719670649890155,model_autofill,False
 "হ, ঈদের দিন আজ।",Sarcastic_negative,0.3301117669670215,auto_second_pass_kept,False
 সবার আগে বাংলাদেশ।,Positive,0.8256836474469921,model_autofill,False
@@ -29,7 +29,7 @@ Comment,Sentiment,sentiment_confidence,sentiment_source,needs_review
 জনগণ কী বলে শুনুন।,Positive,0.4519093179861355,model_autofill,False
 প্রতিটি ভিডিওতে দেখুন।,Negative,0.6774353559602554,model_autofill,False
 জিলাপি আছে নাকি?,Negative,0.3840043469924593,auto_second_pass_kept,False
-"Anayet Ahamed জি ভাই, পুরো ইফতারের সামগ্রী ছিল!!",Sarcastic_negative,0.3658751541779687,auto_second_pass_kept,False
+"[name removed] জি ভাই, পুরো ইফতারের সামগ্রী ছিল!!",Sarcastic_negative,0.3658751541779687,auto_second_pass_kept,False
 কচি বাবু'টাহ্ এখনো বিছানায় হিসু করে,Positive,0.6283651492010819,model_autofill,False
 মনে হচ্ছে এর বয়স ১৬,Sarcastic_negative,0.5781672386188976,model_autofill,False
 Ajk 18 holo? Ami toh vabchilum amr cheye boyosh e boro...,Sarcastic_negative,0.4242539923265094,model_autofill,False
